@@ -5,6 +5,7 @@ import { mountFilterPanel } from '../components/FilterPanel.js';
 import { createFilterBar } from '../components/FilterBar.js';
 import { renderCardGrid } from '../components/CardGrid.js';
 import { showCardInfoModal } from '../components/CardInfoModal.js';
+import { openDigestModal } from '../components/DigestModal.js';
 import { filterCards } from '../modules/cardFilter.js';
 import { sortCardsByOrder } from '../modules/cardSort.js';
 
@@ -42,22 +43,33 @@ async function init() {
     showCardInfoModal(card, infoMaps);
   }
 
+  let lastFiltered = cards;
+  let panel = null;
+  // 數值對照 (2026-12-08)：列目前篩選剩下的卡，Tag 照點選先後
+  function openDigest() {
+    if (!panel) return;
+    const tagIds = panel.getState().tags || [];
+    if (!tagIds.length) return;
+    openDigestModal({ cards: lastFiltered, tagIds, infoMaps });
+  }
+
   function applyAndRender(state, schema, cdRanges) {
     const filtered = filterCards(cards, state, schema, cdRanges);
+    lastFiltered = filtered;
     totalLabel.textContent = `共 ${filtered.length} / ${cards.length} 張卡片`;
     renderCardGrid(gridHost, filtered, cardMaps, { onCardClick: showDetail });
   }
 
   // 觸控裝置的收合式篩選列（FilterBar.js）；左邊的小字沿用頁首說明。
   // 電腦上這條列不顯示，頁首照舊。
-  const bar = createFilterBar(filterHost, { noteHtml: descEl ? descEl.innerHTML : '' });
+  const bar = createFilterBar(filterHost, { noteHtml: descEl ? descEl.innerHTML : '', onDigest: openDigest });
   bar.el.classList.add('fbar--page');
   document.getElementById('filter-bar-host').replaceWith(bar.el);
 
-  const panel = await mountFilterPanel(filterHost, (state) => {
+  panel = await mountFilterPanel(filterHost, (state) => {
     applyAndRender(state, panel.schema, panel.cdRanges);
     bar.update(panel);
-  });
+  }, { onDigest: openDigest });
   applyAndRender(panel.getState(), panel.schema, panel.cdRanges);
   bar.update(panel);
 }

@@ -1789,3 +1789,76 @@ hr.ql-divider {
   content: ''; position: absolute; left: 0; top: 0; bottom: 0;
   width: 1px; background: var(--border);
 }
+
+/* =========================================================
+   數值對照 (2026-12-08, DigestModal.js)
+   篩選上方「數值對照」按鈕（電腦在「重設」左邊；觸控在「清空」左邊）＋視窗。
+   數值照畫布「數值對照①～⑧」。
+   ========================================================= */
+.filter-panel-header { gap: 8px; }
+.filter-count { flex: 1; min-width: 0; }
+
+.modal-box.modal-digest { width: 722px; max-width: 100%; max-height: calc(88vh + 2px); overflow: hidden; }
+.modal-digest .modal-header { position: relative; }
+.modal-digest .dg-hint {
+  position: absolute; left: 110px; top: 25px;
+  font-size: 16px; line-height: 1; color: #6f6a8a; white-space: nowrap;
+  pointer-events: none;
+}
+.modal-digest .modal-body { padding: 0; overflow: hidden; position: relative; display: flex; flex-direction: column; min-height: 0; flex: 0 1 auto; }
+.dg-scroll { overflow-y: auto; min-height: 0; flex: 0 1 auto; scrollbar-width: none; overscroll-behavior: contain; }
+.dg-scroll::-webkit-scrollbar { display: none; }
+.dg-list { padding: 8px 22px 14px; }
+.dg-fade {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 48px;
+  background: linear-gradient(180deg, rgba(25, 23, 39, 0), #191727);
+  pointer-events: none;
+}
+.dg-fade[hidden] { display: none; }
+
+.dg-row { position: relative; height: 120px; border-top: 1px solid #45405f; }
+.dg-row:first-child { border-top: 0; }
+.dg-face {
+  position: absolute; left: 0; top: calc(50% - 39.89px);
+  width: 64px; height: 64px; padding: 0; margin: 0;
+  border: 2px solid var(--border); border-radius: 10px;
+  overflow: hidden; background: var(--bg-card); cursor: pointer;
+}
+.dg-face img { position: absolute; left: 0; top: 0; max-width: none; display: block; user-select: none; -webkit-user-drag: none; }
+.dg-rar {
+  position: absolute; left: 9px; top: calc(50% + 26.11px);
+  width: 46px; height: 22px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cinzel', serif; font-size: 12px; font-weight: 700; line-height: normal;
+}
+.dg-content {
+  position: absolute; left: 84px; right: 0; top: 50%; transform: translateY(-50%);
+  display: flex; flex-direction: column; gap: 6px; min-width: 0;
+}
+.dg-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; row-gap: 2px; font-size: 14px; line-height: 20px; }
+.dg-tag {
+  color: #a29cbf; font-size: 12.5px; line-height: 18px; white-space: nowrap;
+  padding: 1px 3px; background: #39364c; opacity: .96; border-radius: 4px; flex-shrink: 0;
+}
+.dg-text { color: #ece9f7; }
+.dg-pc { color: #f0d596; font-weight: 600; }
+
+@media (pointer: coarse) {
+  .fbar-digest { padding: 6px 10px; color: var(--accent-teal); }
+  .fbar-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+  .modal-overlay.modal-overlay-digest { padding: 16px; }
+  .modal-box.modal-digest { width: 100%; max-height: min(746px, calc(100dvh - 98px)); }
+  .modal-digest .modal-header { padding: 14px 16px; }
+  .modal-digest .dg-hint { left: 98px; top: 21px; font-size: 13px; }
+  .dg-list { padding: 4px 16px 10px; }
+  .dg-row {
+    height: auto; min-height: 96px; padding: 24px 0 24px 74px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .dg-face { width: 56px; height: 56px; top: calc(50% - 35.89px); }
+  .dg-rar { left: 5px; top: calc(50% + 22.11px); }
+  .dg-content { position: static; transform: none; }
+  .dg-line { font-size: 13.5px; }
+  .dg-text { flex-basis: 100%; }
+}

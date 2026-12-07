@@ -18,6 +18,8 @@ const TOUCH_QUERY = '(pointer: coarse)';
  * @param {Object} [opts]
  * @param {string} [opts.noteHtml] - 列左邊的小字說明（卡片資料庫用）；不傳的話
  *   條件摘要改放在按鈕左邊同一行
+ * @param {() => void} [opts.onDigest] - 有傳才在「清空」左邊加「數值對照」按鈕
+ *   (2026-12-08)；沒選任何技能 Tag 時不能按
  * @returns {{ el: HTMLElement, update: (panel:Object) => void, setNote: (html:string) => void }}
  */
 export function createFilterBar(sidebar, opts = {}) {
@@ -43,7 +45,18 @@ export function createFilterBar(sidebar, opts = {}) {
   toggleBtn.className = 'fbar-btn fbar-toggle';
   toggleBtn.textContent = '篩選';
   toggleBtn.setAttribute('aria-expanded', 'false');
-  row.append(note, clearBtn, toggleBtn);
+  let digestBtn = null;
+  if (opts.onDigest) {
+    digestBtn = document.createElement('button');
+    digestBtn.type = 'button';
+    digestBtn.className = 'fbar-btn fbar-digest';
+    digestBtn.textContent = '數值對照';
+    digestBtn.disabled = true;
+    digestBtn.addEventListener('click', () => opts.onDigest());
+    row.append(note, digestBtn, clearBtn, toggleBtn);
+  } else {
+    row.append(note, clearBtn, toggleBtn);
+  }
 
   const drop = document.createElement('div');
   drop.className = 'fbar-drop';
@@ -51,7 +64,7 @@ export function createFilterBar(sidebar, opts = {}) {
   // 沒有說明文字（選卡視窗）時，條件摘要直接放在按鈕左邊同一行
   if (opts.noteHtml === undefined) {
     note.remove();
-    row.insertBefore(summary, clearBtn);
+    row.insertBefore(summary, digestBtn || clearBtn);
     bar.append(row, drop);
   } else {
     bar.append(row, summary, drop);
@@ -101,6 +114,10 @@ export function createFilterBar(sidebar, opts = {}) {
     toggleBtn.textContent = n > 0 ? `篩選（${n}）` : '篩選';
     toggleBtn.classList.toggle('is-active', n > 0);
     clearBtn.hidden = n === 0;
+    if (digestBtn) {
+      const st = panel.getState();
+      digestBtn.disabled = !(st.tags && st.tags.length);
+    }
     const labels = panel.getActiveLabels();
     summary.textContent = labels.join('、');
     summary.hidden = labels.length === 0;

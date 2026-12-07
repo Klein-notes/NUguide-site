@@ -342,5 +342,12 @@
     "sortOrder": 50,
     "group": "survival",
     "icon": "assets/img/tags/atk_down.svg"
+  },
+  {
+    "id": "aoe_heal_atk",
+    "label": "全體治療・攻擊手",
+    "sortOrder": 51,
+    "group": "damage",
+    "icon": "assets/img/tags/aoe_heal_atk.svg"
   }
 ]

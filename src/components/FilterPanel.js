@@ -22,6 +22,9 @@ function withFilterTagGroups(options) {
  * @param {Object} [opts]
  * @param {string[]} [opts.fields] - 只顯示這幾類篩選（filter-schema.json 的 field）。
  *   不傳＝全部顯示，跟以前一樣 (2026-11-05，後台「我的最愛」選取卡片用)。
+ * @param {(state: Object) => void} [opts.onDigest] - 數值對照的開關 (2026-12-08)：有傳才在
+ *   「重設」左邊加「數值對照」按鈕（沒選任何技能 Tag 時不能按），上方文字也才改成
+ *   「已選 N 項」／沒選不寫字。卡片資料庫、選擇卡片、編輯整隊傳；其他地方不傳＝跟以前一樣。
  * @returns {Promise<{ getState: () => Object, reset: () => void, schema: Array, cdRanges: Array }>}
  */
 export async function mountFilterPanel(container, onChange, opts = {}) {
@@ -42,11 +45,16 @@ export async function mountFilterPanel(container, onChange, opts = {}) {
   let state = createEmptyFilterState(schema);
   let countEl = null;
   let clearBtnEl = null;
+  let digestBtnEl = null;
 
+  // 數值對照 (2026-12-08)：有傳 onDigest 的篩選（卡片資料庫、選擇卡片、編輯整隊）
+  // 沒選條件時不寫字，有選時寫「已選 N 項」；其他地方（後台我的最愛等）維持原樣。
   function updateHeader() {
     const active = countActiveFilters(state);
-    countEl.textContent = active > 0 ? `已套用 ${active} 項篩選條件` : '尚未套用篩選條件';
+    if (opts.onDigest) countEl.textContent = active > 0 ? `已選 ${active} 項` : '';
+    else countEl.textContent = active > 0 ? `已套用 ${active} 項篩選條件` : '尚未套用篩選條件';
     clearBtnEl.disabled = active === 0;
+    if (digestBtnEl) digestBtnEl.disabled = !(state.tags && state.tags.length);
   }
 
   // Renders (or re-renders) just ONE group's own options into its own
@@ -169,7 +177,16 @@ export async function mountFilterPanel(container, onChange, opts = {}) {
       renderAll();
       onChange(state);
     });
-    header.append(countEl, clearBtnEl);
+    if (opts.onDigest) {
+      digestBtnEl = document.createElement('button');
+      digestBtnEl.type = 'button';
+      digestBtnEl.className = 'btn btn-sm btn-secondary';
+      digestBtnEl.textContent = '數值對照';
+      digestBtnEl.addEventListener('click', () => opts.onDigest(state));
+      header.append(countEl, digestBtnEl, clearBtnEl);
+    } else {
+      header.append(countEl, clearBtnEl);
+    }
     container.appendChild(header);
     updateHeader();
 

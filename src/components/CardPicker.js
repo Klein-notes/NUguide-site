@@ -5,6 +5,7 @@ import { createFilterBar } from './FilterBar.js';
 import { renderCardGrid } from './CardGrid.js';
 import { renderCardButton } from './CardButton.js';
 import { showCardInfoModal } from './CardInfoModal.js';
+import { openDigestModal } from './DigestModal.js';
 import { loadJSON, DataSources, toMap } from '../core/dataLoader.js';
 import { filterCards } from '../modules/cardFilter.js';
 import { sortCardsByOrder } from '../modules/cardSort.js';
@@ -187,7 +188,18 @@ export function openCardPicker(opts = {}) {
     layout.append(filterHost, gridCol);
     // 觸控裝置的收合式篩選列 (FilterBar.js)，固定在視窗內容最上方；
     // 電腦上不顯示
-    const bar = createFilterBar(filterHost);
+    // 數值對照 (2026-12-08)：列目前卡片區顯示的卡（置頂的在前），在選擇卡片上面再開一層
+    let panel = null;
+    let lastList = withoutLocked(cards, lockedCards);
+    function openDigest() {
+      const tagIds = panel ? panel.getState().tags || [] : [];
+      if (!tagIds.length) return;
+      const shown = favoriteIds.size
+        ? [...lastList.filter((c) => favoriteIds.has(c.id)), ...lastList.filter((c) => !favoriteIds.has(c.id))]
+        : lastList;
+      openDigestModal({ cards: shown, tagIds, infoMaps });
+    }
+    const bar = createFilterBar(filterHost, { onDigest: openDigest });
     bar.el.classList.add('fbar--modal-top');
     body.append(bar.el, layout);
 
@@ -215,11 +227,12 @@ export function openCardPicker(opts = {}) {
       emptyBody: '試著取消一些篩選條件，範圍會重新放寬。',
     };
 
-    const panel = await mountFilterPanel(filterHost, (state) => {
+    panel = await mountFilterPanel(filterHost, (state) => {
       const filtered = filterCards(cards, state, panel.schema, panel.cdRanges);
-      renderPinnedGrid(favHost, gridHost, withoutLocked(filtered, lockedCards), favoriteIds, cardMaps, gridOpts);
+      lastList = withoutLocked(filtered, lockedCards);
+      renderPinnedGrid(favHost, gridHost, lastList, favoriteIds, cardMaps, gridOpts);
       bar.update(panel);
-    });
+    }, { onDigest: openDigest });
 
     renderPinnedGrid(favHost, gridHost, withoutLocked(cards, lockedCards), favoriteIds, cardMaps, gridOpts);
     bar.update(panel);
@@ -332,7 +345,18 @@ export function openTeamPicker(initialMembers = [], opts = {}) {
     body.appendChild(layout);
     // 觸控裝置的收合式篩選列 (FilterBar.js)：放在上方固定條的最下面
     // （renderSlots 每次重畫都會重新接上）；電腦上不顯示
-    const bar = createFilterBar(filterHost);
+    // 數值對照 (2026-12-08)：列目前卡片區顯示的卡（置頂的在前），在編輯整隊上面再開一層
+    let panel = null;
+    function openDigest() {
+      const tagIds = panel ? panel.getState().tags || [] : [];
+      if (!tagIds.length) return;
+      const list = withoutLocked(lastFiltered, currentLocked());
+      const shown = favoriteIds.size
+        ? [...list.filter((c) => favoriteIds.has(c.id)), ...list.filter((c) => !favoriteIds.has(c.id))]
+        : list;
+      openDigestModal({ cards: shown, tagIds, infoMaps });
+    }
+    const bar = createFilterBar(filterHost, { onDigest: openDigest });
     bar.el.classList.add('fbar--in-row');
 
     const { close, box } = openModal({
@@ -465,11 +489,11 @@ export function openTeamPicker(initialMembers = [], opts = {}) {
       });
     }
 
-    const panel = await mountFilterPanel(filterHost, (state) => {
+    panel = await mountFilterPanel(filterHost, (state) => {
       lastFiltered = filterCards(cards, state, panel.schema, panel.cdRanges);
       renderGrid();
       bar.update(panel);
-    });
+    }, { onDigest: openDigest });
 
     renderSlots();
     renderGrid();
