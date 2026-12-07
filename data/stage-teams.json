@@ -343,22 +343,6 @@
     ]
   },
   {
-    "stageId": "stage_SP_4_2",
-    "teams": [
-      {
-        "name": "星布+偵布+遊布+魔伊+馬可",
-        "note": "https://youtu.be/kMMXjsbw0E0",
-        "members": [
-          "card_070",
-          "card_062",
-          "card_079",
-          "card_086",
-          "card_053"
-        ]
-      }
-    ]
-  },
-  {
     "stageId": "stage__02_2",
     "teams": [
       {
@@ -450,6 +434,22 @@
           "card_145",
           "card_134",
           "card_130"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_SP_4_2",
+    "teams": [
+      {
+        "name": "銀伊+眼鏡伊+華歛+槍啖+華啖",
+        "note": "https://youtu.be/XHp5On7dFVQ",
+        "members": [
+          "card_030",
+          "card_108",
+          "card_096",
+          "card_049",
+          "card_095"
         ]
       }
     ]
