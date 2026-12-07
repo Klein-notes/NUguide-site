@@ -2302,5 +2302,60 @@
     "roundTable": [],
     "rowBreak": true,
     "sortOrder": 1
+  },
+  {
+    "id": "stage__02_5",
+    "chapter": "失序驚魂夜 高難",
+    "order": "機關-02",
+    "title": "失序驚魂夜 高難 機關-02",
+    "enemies": [
+      {
+        "name": "實驗人偶",
+        "note": "無視屬性相剋",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__02_5_0_實驗人偶.png",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.6246100051847895,
+        "imageOffsetY": 0.5153809262995135
+      },
+      {
+        "name": "緊追在後人偶",
+        "note": "不會受到傷害",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__02_5_1_緊追在後人偶.png",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5498152609813581,
+        "imageOffsetY": 0.4339953902500128
+      },
+      {
+        "name": "實驗人偶",
+        "note": "無視屬性相剋",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__02_5_2_實驗人偶.png",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.534510294596354,
+        "imageOffsetY": 0.45275228510393145
+      }
+    ],
+    "guide": "<p>[官方Tips]</p><ul><li>３號位帶 全體攻擊 或 指定兩人偶佔位攻擊</li><li>推薦 增加我方傷害 角色 降低負面狀態影響</li><li>推薦 攻擊型輔助</li></ul>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T3、10、17",
+        "col2": "攻擊兩人偶各兩次"
+      },
+      {
+        "col1": "T5、12",
+        "col2": "３號位必殺（1、2、4、5 被麻痺）<br>"
+      },
+      {
+        "col1": "T7、14",
+        "col2": "1、4 必殺 <span style=\"color: rgb(79, 200, 176);\">木人偶</span>，2、5 普攻 <span style=\"color: rgb(201, 164, 92);\">水人偶</span>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
   }
 ]
