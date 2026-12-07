@@ -2251,5 +2251,56 @@
     ],
     "rowBreak": false,
     "sortOrder": 3
+  },
+  {
+    "id": "stage__01_5",
+    "chapter": "失序驚魂夜 高難",
+    "order": "機關-01",
+    "title": "失序驚魂夜 高難 機關-01",
+    "enemies": [
+      {
+        "name": "窮追不捨人偶",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__01_5_0_窮追不捨人偶.png",
+        "imageZoom": 1.12,
+        "imageOffsetX": 0.4643516687359417,
+        "imageOffsetY": 0.5006145901150174
+      },
+      {
+        "name": "緊追在後人偶",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__01_5_1_緊追在後人偶.png",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.6205518049894324,
+        "imageOffsetY": 0.5841876585787125
+      },
+      {
+        "name": "啖天",
+        "note": "不會受到持續傷害",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__01_5_2_啖天.png",
+        "imageZoom": 1.14,
+        "imageOffsetX": 0.5945568084716797,
+        "imageOffsetY": 0.5499985655308417
+      },
+      {
+        "name": "艾德蒙特",
+        "note": "不會受到持續傷害",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__01_5_3_艾德蒙特.png",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.6452446932816387,
+        "imageOffsetY": 0.5974104139539931
+      }
+    ],
+    "guide": "<p>[官方Tips]</p><ul><li>超過17回即失敗</li><li>無法嘲諷</li><li>4、5號位，須帶CD３成員</li><li>推薦 持續傷害、普攻 隊伍</li><li>治癒放３號位</li></ul><p><br></p><p>★ 攻擊力夠，可以無視機制，直接打兩個人偶即可。（還沒打完前</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [],
+    "rowBreak": true,
+    "sortOrder": 1
   }
 ]
