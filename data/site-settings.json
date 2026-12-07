@@ -537,8 +537,8 @@
       "bgGradientEnabled": true,
       "bgGradientAngle": 17,
       "bgGradientColors": [
-        "#565348",
-        "#684a18"
+        "#1c6e55",
+        "#df3030"
       ],
       "bgGradientPositions": [
         0,
@@ -556,8 +556,8 @@
         50,
         100
       ],
-      "numberColor": "#e2d5bb",
-      "numberColorDisabled": "#866e3c",
+      "numberColor": "#ff7070",
+      "numberColorDisabled": "#8c4a4d",
       "buttonStyle": {
         "fontFamily": "display",
         "fontSize": 15,
@@ -567,8 +567,8 @@
         "gradientEnabled": true,
         "gradientAngle": 17,
         "gradientColors": [
-          "#37332e",
-          "#3f2f1c"
+          "#1a473c",
+          "#912b30"
         ],
         "bgColor": "#211f30",
         "borderColor": "#c9a45c",
