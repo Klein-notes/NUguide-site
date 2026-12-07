@@ -1410,35 +1410,35 @@
     "title": "忘卻遺跡 第 24 季 SP - 3",
     "enemies": [
       {
-        "name": "歛",
+        "name": "伊得",
         "note": "",
-        "elementId": "dark",
-        "image": "assets/img/enemies/stage_8_3_1_歛.webp",
-        "imageZoom": 1.18,
-        "imageOffsetX": 0.5967107267461271,
-        "imageOffsetY": 0.5260222634495736
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_SP_4_2_0_伊得.png",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.5452432876978166,
+        "imageOffsetY": 0.5449596307216548
       }
     ],
-    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3i8i35ilep?r=637612370204182\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十三季 檢定60</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>本關最多只能打21回合</p><p>必須帶補師並放在<span style=\"color: rgb(79, 200, 176);\">第3位</span></p><p><br></p><p>每經過1回合，華歛獲得減傷4%（最多20層）</p><p>我方1245位攻擊會導致攻擊力減少10%（可疊加），在一個循環最後可以消除40%攻擊力debuff</p><p>通常一個循環攻擊4次，然後防禦（純輔助可以保持攻擊）</p><p><br></p><p>推薦<span style=\"color: rgb(79, 200, 176);\">有緩補力的補師</span>，推薦帶<span style=\"color: rgb(79, 200, 176);\">會攻擊的輔助</span></p><p>建議帶至少3隻能攻擊的角色，確保後期護盾回合不會被打死</p><p>推薦<span style=\"color: rgb(79, 200, 176);\">3-5CD的必殺隊</span>，普攻隊、觸發隊的優先度較低</p><p>高額的輔助量可以減輕攻擊力減少的debuff，可以考慮會攻擊的雙輔助隊</p><p><br></p><p>注意越打到後期，華歛減傷越高越難打，20回合華歛就有減傷70+%了</p><p>建議至少帶一隻<span style=\"color: rgb(79, 200, 176);\">易傷角</span>，例如：偵布、劍副、槍啖、星副、舞布、泳啖等等</p><p>用毒隊帶蝶奧，就不需要考慮太多減傷/易傷的問題（蝶奧毒易傷高+持續傷害的公式略有不同）</p><p><br></p><p>由於我方每5回合開大，要有魔伊、星布那種減CD角才能帶大炮角</p>",
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jh3z8kpyq\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十四季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>．<span style=\"color: rgb(226, 96, 79);\">限制18回合</span>，沒辦法慢攻</p><p>．<span style=\"color: rgb(226, 96, 79);\">帶超過1隻輔助，我方全體造成傷害減少30%</span></p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">【伊得】</span></p><p>伊得被攻擊，會以20%攻擊力反擊我方的 攻擊者</p><p>我方普攻：伊得攻擊力+3%（最多40層）</p><p>我方必殺：伊得攻擊力+2%（最多10層）</p><p><br></p><p>如果前面不斷普攻+必殺，伊得的攻擊力會上升很快</p><p>如果會被打死，請控制節奏，避免普攻，補師也不要多餘的普攻</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">★ T4、10 等回合，要打掉護盾，但是有減傷機制</span></p><p>．必殺 / 觸發隊 建議帶２名 3CD角</p><p>．普攻隊 建議先讓 輔、補 普攻，最後才讓 主要攻擊手 普攻</p><p><br></p><p>由於6CD機制的關係，T4打護盾，T7必須普攻，純3CD必殺隊節奏被卡住，不會很好用</p><p><br></p><p>強烈建議帶 <span style=\"color: rgb(79, 200, 176);\">強緩補</span></p><p><br></p>",
     "recommendedTags": [],
     "hidden": false,
     "archived": false,
     "roundTable": [
       {
-        "col1": "<span style=\"font-size: 14.4px;\">T3、8、13、18</span>",
-        "col2": "<span style=\"color: rgb(79, 200, 176);\">補師先防禦，再讓其他人普攻</span><br>（補師防禦可解除我方全體防禦狀態，<br>&nbsp; &nbsp; 華歛被攻擊會反擊我方全體來消護盾；<br>&nbsp; &nbsp; 我方護盾越厚，華歛的群攻大招越痛）"
+        "col1": "<span style=\"font-size: 14.4px;\">T1、7、13、19</span>",
+        "col2": "輔助、攻擊手 先普攻 → 補師 防禦"
       },
       {
-        "col1": "<span style=\"font-size: 14.4px;\">T5、10、15、20</span>",
-        "col2": "<span style=\"font-size: 14.4px;\">1、2、4、5 開必殺，<span style=\"color: rgb(79, 200, 176);\">補師普攻（補師不能開必殺）</span></span>"
+        "col1": "<span style=\"font-size: 14.4px;\">T4、10、16、22</span>",
+        "col2": "必須打掉伊得的護盾，否則全體被降療80%<br>．伊得 被普攻/必殺的傷害 減少50%（減傷）<br>．伊得 被必殺1次，會解除50%必殺減傷<br>．我方普攻，會令伊得 受到普攻傷害+15%"
       },
       {
-        "col1": "<span style=\"font-size: 14.4px;\">T7、12、17</span>",
-        "col2": "<span style=\"font-size: 14.4px;\">1、2、4、5 防禦（1245位消除40%攻擊力debuff）</span>"
+        "col1": "<span style=\"font-size: 14.4px;\">T6、12、18、24</span>",
+        "col2": "<span style=\"font-size: 14.4px;\">至少3人攻擊、剩下2人防禦（下回合如果補師會死就補師防禦）</span>"
       }
     ],
     "rowBreak": false,
-    "sortOrder": 9.3
+    "sortOrder": 3
   },
   {
     "id": "stage__01_2",
