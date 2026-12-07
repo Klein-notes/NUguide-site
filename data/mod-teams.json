@@ -854,5 +854,74 @@
         "col2": "《調整覆蓋範圍》後，要&nbsp;<span style=\"color: rgb(201, 164, 92);\">大於 15% 血量傷害</span>。"
       }
     ]
+  },
+  "stage__01_5": {
+    "members": [
+      "card_070",
+      "card_113",
+      "card_124",
+      "card_095",
+      "card_111"
+    ],
+    "roundTable": [
+      {
+        "col1": "",
+        "col2": "直接打兩人偶，三回合結束。"
+      }
+    ]
+  },
+  "stage__02_5": {
+    "members": [
+      "card_070",
+      "card_113",
+      "card_132",
+      "card_095",
+      "card_111"
+    ],
+    "roundTable": [
+      {
+        "col1": "T3、10",
+        "col2": "攻擊兩人偶各兩次"
+      },
+      {
+        "col1": "T5、12",
+        "col2": "３必殺（1、2、4、5 被麻痺）"
+      },
+      {
+        "col1": "T7、14",
+        "col2": "1、4 必殺 <span style=\"color: rgb(79, 200, 176);\">木</span>，2、5 普攻 <span style=\"color: rgb(201, 164, 92);\">水</span>"
+      }
+    ]
+  },
+  "stage__03_5": {
+    "members": [
+      "card_137",
+      "card_119",
+      "card_113",
+      "card_015",
+      "card_095"
+    ],
+    "roundTable": [
+      {
+        "col1": "T1",
+        "col2": "全必殺"
+      },
+      {
+        "col1": "T2",
+        "col2": "２ &gt; １ &gt; ５防禦，３、４普攻"
+      },
+      {
+        "col1": "T4",
+        "col2": "全必殺 順序１ &gt; ４ &gt; ５ &gt; ３ &gt; ２（ 3CD隊可全必殺 ）"
+      },
+      {
+        "col1": "T6",
+        "col2": "全防（該回合能打完的話可攻擊）"
+      },
+      {
+        "col1": "<br>",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">照著打會慢慢毒死</span>"
+      }
+    ]
   }
 }
