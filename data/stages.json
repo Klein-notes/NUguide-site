@@ -2357,5 +2357,54 @@
     ],
     "rowBreak": false,
     "sortOrder": 2
+  },
+  {
+    "id": "stage__03_5",
+    "chapter": "失序驚魂夜 高難",
+    "order": "機關-03",
+    "title": "失序驚魂夜 高難 機關-03",
+    "enemies": [
+      {
+        "name": "賈斯帕",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__03_5_0_賈斯帕.png",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.5918039217200085,
+        "imageOffsetY": 0.5004916720920138
+      }
+    ],
+    "guide": "<p>賈斯帕《啟動》前不會受到任何 攻擊 傷害（ 持續傷害可 ）</p><hr class=\"ql-divider\"><p>推薦 持續傷害 / 普攻 / 觸發 隊伍</p><p>治療放３或４號位</p><p><br></p><p>★ 毒隊有練很輕鬆 👍</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T1、7、13",
+        "col2": "全必殺（五枚硬幣）"
+      },
+      {
+        "col1": "T2、8、14<br>",
+        "col2": "２ &gt; １ &gt; ５防禦，３、４普攻<br>"
+      },
+      {
+        "col1": "T3、9、15",
+        "col2": "可攻擊"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "全普攻 順序１ &gt; ４ &gt; ５ &gt; ３ &gt; ２（ 3CD隊可全必殺 ）<br>（ 1 &gt; 5 &gt; 4 &gt; 3 &gt; 2 也可）"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "可攻擊"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "全防（該回合能打完的話可攻擊）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
   }
 ]
