@@ -1,9 +1,9 @@
 [
   {
     "id": "stage_8_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "7 - 1",
-    "title": "忘卻遺跡 第 23 季 7 - 1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "6 - 1",
+    "title": "忘卻遺跡 第 24 季 6 - 1",
     "enemies": [
       {
         "name": "自信的居民",
@@ -38,14 +38,14 @@
     "hidden": false,
     "roundTable": [],
     "rowBreak": true,
-    "sortOrder": 7.1,
+    "sortOrder": 6.1,
     "archived": false
   },
   {
     "id": "stage_8_3",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "7 - 3",
-    "title": "忘卻遺跡 第 23 季 7 - 3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "6 - 3",
+    "title": "忘卻遺跡 第 24 季 6 - 3",
     "enemies": [
       {
         "name": "霞羽？",
@@ -142,15 +142,15 @@
         "col2": "<span style=\"font-size: 14.4px;\">隨便行動</span>"
       }
     ],
-    "sortOrder": 7.3,
+    "sortOrder": 6.3,
     "rowBreak": false,
     "archived": false
   },
   {
     "id": "stage_8_2_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "7 - 2",
-    "title": "忘卻遺跡 第 23 季 7 - 2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "6 - 2",
+    "title": "忘卻遺跡 第 24 季 6 - 2",
     "enemies": [
       {
         "name": "天真的小偷",
@@ -185,7 +185,7 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 7.2,
+    "sortOrder": 6.2,
     "archived": false
   },
   {
@@ -231,9 +231,9 @@
   },
   {
     "id": "stage_7_1_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "6 - 1",
-    "title": "忘卻遺跡 第 23 季 6 - 1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "5 - 1",
+    "title": "忘卻遺跡 第 24 季 5 - 1",
     "enemies": [
       {
         "name": "在走廊徘徊的幽",
@@ -255,7 +255,7 @@
       }
     ],
     "rowBreak": true,
-    "sortOrder": 6.1,
+    "sortOrder": 5.1,
     "archived": false
   },
   {
@@ -375,9 +375,9 @@
   },
   {
     "id": "stage_7_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "6 - 2",
-    "title": "忘卻遺跡 第 23 季 6 - 2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "5 - 2",
+    "title": "忘卻遺跡 第 24 季 5 - 2",
     "enemies": [
       {
         "name": "回憶重現 驅魔師",
@@ -425,13 +425,13 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 6.2
+    "sortOrder": 5.2
   },
   {
     "id": "stage_7_3",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "6 - 3",
-    "title": "忘卻遺跡 第 23 季 6 - 3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "5 - 3",
+    "title": "忘卻遺跡 第 24 季 5 - 3",
     "enemies": [
       {
         "name": "八雲",
@@ -484,7 +484,7 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 6.3
+    "sortOrder": 5.3
   },
   {
     "id": "stage_55_2",
@@ -764,9 +764,9 @@
   },
   {
     "id": "stage_6_1",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "5 - 1",
-    "title": "忘卻遺跡 第 23 季 5 - 1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "4 - 1",
+    "title": "忘卻遺跡 第 24 季 4 - 1",
     "enemies": [
       {
         "name": "辛辣蛋包飯",
@@ -802,13 +802,13 @@
       }
     ],
     "rowBreak": true,
-    "sortOrder": 5.1
+    "sortOrder": 4.1
   },
   {
     "id": "stage_6_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "5 - 2",
-    "title": "忘卻遺跡 第 23 季 5 - 2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "4 - 2",
+    "title": "忘卻遺跡 第 24 季 4 - 2",
     "enemies": [
       {
         "name": "難相處的鹿妖",
@@ -843,13 +843,13 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 5.2
+    "sortOrder": 4.2
   },
   {
     "id": "stage_6_3",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "5 - 3",
-    "title": "忘卻遺跡 第 23 季 5 - 3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "4 - 3",
+    "title": "忘卻遺跡 第 24 季 4 - 3",
     "enemies": [
       {
         "name": "無敵女僕 可可",
@@ -876,13 +876,13 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 5.3
+    "sortOrder": 4.3
   },
   {
     "id": "stage_5_1",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "4 - 1",
-    "title": "忘卻遺跡 第 23 季 4 - 1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "3 - 1",
+    "title": "忘卻遺跡 第 24 季 3 - 1",
     "enemies": [
       {
         "name": "湖裡的小可愛",
@@ -927,13 +927,13 @@
       }
     ],
     "rowBreak": true,
-    "sortOrder": 4.1
+    "sortOrder": 3.1
   },
   {
     "id": "stage_5_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "4 - 2",
-    "title": "忘卻遺跡 第 23 季 4 - 2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "3 - 2",
+    "title": "忘卻遺跡 第 24 季 3 - 2",
     "enemies": [
       {
         "name": "兇猛的雪怪",
@@ -964,13 +964,13 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 4.2
+    "sortOrder": 3.2
   },
   {
     "id": "stage_5_3",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "4 - 3",
-    "title": "忘卻遺跡 第 23 季 4 - 3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "3 - 3",
+    "title": "忘卻遺跡 第 24 季 3 - 3",
     "enemies": [
       {
         "name": "可爾",
@@ -1032,13 +1032,13 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 4.3
+    "sortOrder": 3.3
   },
   {
     "id": "stage_4_1",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "3 - 1",
-    "title": "忘卻遺跡 第 23 季 3 - 1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "2 - 1",
+    "title": "忘卻遺跡 第 24 季 2 - 1",
     "enemies": [
       {
         "name": "獄卒",
@@ -1073,13 +1073,13 @@
       }
     ],
     "rowBreak": true,
-    "sortOrder": 3.1
+    "sortOrder": 2.1
   },
   {
     "id": "stage_4_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "3 - 2",
-    "title": "忘卻遺跡 第 23 季 3 - 2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "2 - 2",
+    "title": "忘卻遺跡 第 24 季 2 - 2",
     "enemies": [
       {
         "name": "囚犯 40 號",
@@ -1133,13 +1133,13 @@
     "archived": false,
     "roundTable": [],
     "rowBreak": false,
-    "sortOrder": 3.2
+    "sortOrder": 2.2
   },
   {
     "id": "stage_4_3",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "3 - 3",
-    "title": "忘卻遺跡 第 23 季 3 - 3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "2 - 3",
+    "title": "忘卻遺跡 第 24 季 2 - 3",
     "enemies": [
       {
         "name": "艾德蒙特",
@@ -1183,7 +1183,7 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 3.3
+    "sortOrder": 2.3
   },
   {
     "id": "stage_SP_1",
@@ -1263,7 +1263,7 @@
     "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3icdvwqjmh\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>剋屬無效</p><p>我方全體被附上CD變動免疫效果</p><p>星布、魔伊等減CD無效，偵布、遊布等等也沒辦法第1回合開必殺</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">第一階段：</span></p><p>休伊每回合受到傷害減少150%，被攻擊1下增加75%（最多2層）</p><p>我方第3次攻擊才能對休伊造成100%輸出，下毒和反擊無效</p><p>推薦帶 <span style=\"color: rgb(79, 200, 176);\">會攻擊的輔助  例如馬啖、沙副、舞可、萬可</span></p><p>不推薦自殘角學奧，如果要帶上場某些回合不能攻擊</p><p><br></p><p>打到5%鎖血，再攻擊一回合便進入第二階段</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">第二階段：</span></p><p>休伊從1%滿血復活</p><p>機制大部份跟第一階段相同，但休伊沒有150%減傷（下毒、反擊生效）</p><p>攻擊招式也有變化，例如群攻後追加失控攻擊</p>",
     "recommendedTags": [],
     "hidden": false,
-    "archived": false,
+    "archived": true,
     "roundTable": [
       {
         "col1": "<span style=\"color: rgb(201, 164, 92);\">第一階段</span>",
@@ -1310,14 +1310,14 @@
         "col2": "註：<br>如果好好控血，在T12打進5%鎖血線，<br>T13就不會吃到休伊的造傷減少15%，<br>第二階段會有較高輸出"
       }
     ],
-    "rowBreak": true,
+    "rowBreak": false,
     "sortOrder": 9.1
   },
   {
     "id": "stage_SP_3",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "SP - 2",
-    "title": "忘卻遺跡 第 23 季 SP - 2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "SP - 1",
+    "title": "忘卻遺跡 第 24 季 SP - 1",
     "enemies": [
       {
         "name": "愛與正義 布儡",
@@ -1355,14 +1355,14 @@
         "col2": "四人防禦，坦B嘲諷"
       }
     ],
-    "rowBreak": false,
-    "sortOrder": 9.2
+    "rowBreak": true,
+    "sortOrder": 9.1
   },
   {
     "id": "stage_SP_4",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "SP - 3",
-    "title": "忘卻遺跡 第 23 季 SP - 3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "SP - 2",
+    "title": "忘卻遺跡 第 24 季 SP - 2",
     "enemies": [
       {
         "name": "衝鋒隊長 可爾",
@@ -1401,13 +1401,13 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 9.3
+    "sortOrder": 9.2
   },
   {
     "id": "stage_SP_4_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "SP - 4",
-    "title": "忘卻遺跡 第 23 季 SP - 4",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "SP - 3",
+    "title": "忘卻遺跡 第 24 季 SP - 3",
     "enemies": [
       {
         "name": "歛",
@@ -1438,7 +1438,7 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 9.4
+    "sortOrder": 9.3
   },
   {
     "id": "stage__01_2",
@@ -1893,9 +1893,9 @@
   },
   {
     "id": "stage_8_1",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "8 - 1",
-    "title": "忘卻遺跡 第 23 季 8 - 1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "7 - 1",
+    "title": "忘卻遺跡 第 24 季 7 - 1",
     "enemies": [
       {
         "name": "雜技師",
@@ -1957,13 +1957,13 @@
       }
     ],
     "rowBreak": true,
-    "sortOrder": 8.1
+    "sortOrder": 7.1
   },
   {
     "id": "stage_8_2_3",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "8 - 2",
-    "title": "忘卻遺跡 第 23 季 8 - 2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "7 - 2",
+    "title": "忘卻遺跡 第 24 季 7 - 2",
     "enemies": [
       {
         "name": "驚嚇的猛獸",
@@ -2015,13 +2015,13 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 8.2
+    "sortOrder": 7.2
   },
   {
     "id": "stage_8_3_2",
-    "chapter": "忘卻遺跡 第 23 季",
-    "order": "8 - 3",
-    "title": "忘卻遺跡 第 23 季 8 - 3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "7 - 3",
+    "title": "忘卻遺跡 第 24 季 7 - 3",
     "enemies": [
       {
         "name": "布魯恩",
@@ -2056,7 +2056,7 @@
       }
     ],
     "rowBreak": false,
-    "sortOrder": 8.3
+    "sortOrder": 7.3
   },
   {
     "id": "stage__01_4",
