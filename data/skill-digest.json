@@ -1,54 +1,183 @@
 {
-  "card_054": {
-    "skillHash": "4c99f1738fdc",
-    "face": {
-      "x": 92,
-      "y": 148,
-      "s": 430,
-      "w": 616,
-      "h": 896
-    },
+  "card_001": {
+    "skillHash": "dae55b049393",
     "tags": {
-      "aoe_heal_atk": "攻擊力 25%，全體持續治療 3 回合"
+      "normal_atk": "攻擊力 125% 單體傷害，之後普攻追加攻擊力 143% 追擊（3 回合）",
+      "followup_atk": "普攻時追加攻擊力 143% 追擊（3 回合）"
     }
   },
-  "card_116": {
-    "skillHash": "b469ef9eff24",
-    "face": {
-      "x": 112,
-      "y": 85,
-      "s": 520,
-      "w": 704,
-      "h": 862
-    },
+  "card_002": {
+    "skillHash": "29032abb3e0e",
     "tags": {
-      "aoe_heal_atk": "攻擊力 60%，全體持續治療 2 回合"
+      "burst": "攻擊力 345% 單體傷害",
+      "own_dmg_up": "自身攻擊力 25%（3 回合）"
     }
   },
-  "card_048": {
-    "skillHash": "e899df745b25",
-    "face": {
-      "x": 75,
-      "y": 105,
-      "s": 500,
-      "w": 728,
-      "h": 968
-    },
+  "card_003": {
+    "skillHash": "539a77d674e8",
     "tags": {
-      "aoe_heal_atk": "攻擊力 44%，全體持續治療 4 回合"
+      "hot": "攻擊力 182% 全體治療，再加攻擊力 24% 持續治療 4 回合"
     }
   },
-  "card_139": {
-    "skillHash": "31e64e3b0492",
-    "face": {
-      "x": 160,
-      "y": 165,
-      "s": 460,
-      "w": 740,
-      "h": 882
-    },
+  "card_004": {
+    "skillHash": "fc25a8f63252",
     "tags": {
-      "aoe_heal_atk": "攻擊力 100% 全體治療，再加攻擊力 64% 持續治療 4 回合"
+      "burst": "攻擊力 657% 單體傷害"
+    }
+  },
+  "card_005": {
+    "skillHash": "f566a6ee7a4b",
+    "tags": {
+      "aoe": "攻擊力 173% 全體傷害，25% 機率麻痺 1 回合"
+    }
+  },
+  "card_006": {
+    "skillHash": "9bd84eec1b91",
+    "tags": {
+      "aoe": "攻擊力 203% 全體傷害"
+    }
+  },
+  "card_007": {
+    "skillHash": "d7ea2f4b534d",
+    "tags": {
+      "burst": "攻擊力 273% 單體傷害，自身造成傷害 12.5%（最多 2 層）"
+    }
+  },
+  "card_008": {
+    "skillHash": "04ba31cbf1de",
+    "tags": {
+      "shield_gain": "自身最大 HP 18%，全體護盾 1 回合"
+    }
+  },
+  "card_009": {
+    "skillHash": "05108bb4978f",
+    "tags": {
+      "burst": "攻擊力 316% 單體傷害，自身造成傷害 25%（2 回合）、自身受到傷害 10%（1 回合）"
+    }
+  },
+  "card_010": {
+    "skillHash": "3c392bff9240",
+    "tags": {
+      "enemy_burst_dmg_up": "目標受必殺傷害 27%（2 回合）"
+    }
+  },
+  "card_011": {
+    "skillHash": "bc0b34f44b10",
+    "tags": {
+      "aoe": "攻擊力 90% 全體傷害",
+      "dot": "攻擊力 30% 持續傷害 3 回合"
+    }
+  },
+  "card_012": {
+    "skillHash": "a575cba073d7",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 152%，全體攻擊力增加 1 回合"
+    }
+  },
+  "card_013": {
+    "skillHash": "eb32313c6cca",
+    "tags": {
+      "taunt": "嘲諷 2 回合，並變為防禦狀態",
+      "shield": "受必殺傷害 -40%、麻痺機率 -50%（2 回合）",
+      "counter": "被攻擊時攻擊力 87% 反擊（2 回合）"
+    }
+  },
+  "card_014": {
+    "skillHash": "ef78d4c84a1d",
+    "tags": {
+      "atk_buff_enemy": "目標受到傷害 10%（9 回合）"
+    }
+  },
+  "card_015": {
+    "skillHash": "f47b2160ce76",
+    "tags": {
+      "dot": "攻擊力 182% 持續傷害 3 回合",
+      "enemy_dmg_down": "目標必殺傷害 -10%（2 回合）",
+      "enemy_dot_dmg_up": "目標受持續傷害 10%（最多 3 層）"
+    }
+  },
+  "card_016": {
+    "skillHash": "10488b4f22f2",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 87%，全體攻擊力增加 2 回合；全體受護盾 75%（2 回合）、受持續治療 75%（3 回合）"
+    }
+  },
+  "card_017": {
+    "skillHash": "6410a3adae65",
+    "tags": {
+      "own_burst_dmg_up": "自身必殺傷害 27%（2 回合）",
+      "target_pos": "攻擊力 156% 打敵方站位 1、3、5"
+    }
+  },
+  "card_018": {
+    "skillHash": "664c860cce05",
+    "tags": {
+      "aoe": "攻擊力 50% 全體傷害，被攻擊時再以攻擊力 81% 全體傷害（2 回合）",
+      "taunt": "嘲諷 1 回合，被攻擊後解除",
+      "counter": "被攻擊時攻擊力 81% 全體反擊（2 回合）"
+    }
+  },
+  "card_019": {
+    "skillHash": "e23900077351",
+    "tags": {
+      "enemy_normal_dmg_up": "目標受普攻傷害 27%（3 回合）"
+    }
+  },
+  "card_020": {
+    "skillHash": "b4271dbfebd5",
+    "tags": {
+      "break_shield": "解除目標防禦狀態",
+      "enemy_burst_dmg_up": "目標受必殺傷害 27%（1 回合）"
+    }
+  },
+  "card_021": {
+    "skillHash": "3266b6868377",
+    "tags": {
+      "own_dmg_up": "自身造成傷害 40%（2 回合）",
+      "normal_atk": "攻擊力 125% 單體傷害，之後普攻追加攻擊力 242% 追擊（2 回合）",
+      "followup_atk": "普攻時追加攻擊力 242% 追擊（2 回合）"
+    }
+  },
+  "card_022": {
+    "skillHash": "f41ed2508b74",
+    "tags": {
+      "heal_tag": "攻擊力 182% 全體治療",
+      "lifesteal": "全體吸血 15%（4 回合）"
+    }
+  },
+  "card_023": {
+    "skillHash": "399a0a3c2c06",
+    "tags": {
+      "lifesteal": "自身吸血 100%（1 回合）",
+      "taunt": "嘲諷 1 回合，並變為防禦狀態",
+      "counter": "被攻擊時自身基礎攻擊力 68% 反擊（2 回合）"
+    }
+  },
+  "card_024": {
+    "skillHash": "4bda3050912c",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 87%，全體攻擊力增加 2 回合",
+      "atk_support": "攻擊力 100% 單體傷害，並以自身基礎攻擊力 87% 增加全體攻擊力（2 回合）"
+    }
+  },
+  "card_025": {
+    "skillHash": "dde7607158a1",
+    "tags": {
+      "atk_buff_enemy": "目標被攻擊時受到傷害 3.5%（3 回合，效果持續 3 回合）"
+    }
+  },
+  "card_026": {
+    "skillHash": "fc69c6806809",
+    "tags": {
+      "own_dmg_up": "自身造成傷害 20%（3 回合）"
+    }
+  },
+  "card_027": {
+    "skillHash": "b062daf403f6",
+    "tags": {
+      "heal_tag": "攻擊力 100% 全體治療",
+      "hot": "攻擊力 45% 全體持續治療 3 回合",
+      "atk_buff_self": "自身基礎攻擊力 17%，全體攻擊力增加 4 回合"
     }
   },
   "card_028": {
@@ -61,20 +190,295 @@
       "h": 980
     },
     "tags": {
+      "burst": "攻擊力 345% 單體傷害",
+      "heal_tag": "自身最大 HP 20%，全體治療",
       "aoe_heal_atk": "自身最大 HP 20%，全體治療"
     }
   },
-  "card_102": {
-    "skillHash": "c54bc9867798",
+  "card_029": {
+    "skillHash": "a3a8dec8fc4f",
+    "tags": {
+      "followup_atk": "我方攻擊定位普攻時追加攻擊力 68% 傷害（3 回合）",
+      "team_normal_dmg_up": "我方攻擊定位普攻時追加攻擊力 68% 傷害（3 回合）"
+    }
+  },
+  "card_030": {
+    "skillHash": "381f2dbc10fe",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 32%，自身以外全體攻擊力增加 5 回合",
+      "cleanse": "自身以外全體必殺冷卻 -1 回合",
+      "team_dmg_down": "全體受到傷害 -5%（5 回合）"
+    }
+  },
+  "card_031": {
+    "skillHash": "125d6ba4df9a",
+    "tags": {
+      "enemy_dmg_down": "目標造成傷害 -10%（3 回合）",
+      "shield": "自身受到傷害 -7.5%（最多 2 層）",
+      "hot": "自身最大 HP 12.5%，自身持續治療 4 回合"
+    }
+  },
+  "card_032": {
+    "skillHash": "fe0e254e390b",
+    "tags": {
+      "atk_buff_enemy": "目標受到傷害 15%（2 回合），之後攻擊時再觸發（4 回合）",
+      "burst": "攻擊力 345% 單體傷害"
+    }
+  },
+  "card_033": {
+    "skillHash": "a3f27dd69e34",
+    "tags": {
+      "taunt": "嘲諷 1 回合，並變為防禦狀態",
+      "shield_gain": "自身最大 HP 18%，全體護盾 1 回合",
+      "team_burst_dmg_down": "全體受必殺傷害 -15%（2 回合）"
+    }
+  },
+  "card_034": {
+    "skillHash": "ee813309cbad",
+    "tags": {
+      "break_shield": "解除目標防禦狀態",
+      "burst": "攻擊力 406% 單體傷害",
+      "multi_hit": "攻擊力 60% 單體 3 次傷害"
+    }
+  },
+  "card_035": {
+    "skillHash": "3b5f0f5390d9",
+    "tags": {
+      "normal_atk": "攻擊力 125% 單體傷害，之後普攻追加攻擊力 94% 追擊兩段（3 回合、2 回合）",
+      "enemy_normal_dmg_up": "目標受普攻傷害 27%（最多 1 層）",
+      "followup_atk": "普攻時追加攻擊力 94% 追擊兩段（3 回合、2 回合）"
+    }
+  },
+  "card_036": {
+    "skillHash": "6e2a6fdac1ec",
+    "tags": {
+      "self_dmg": "自身損失當前 HP 20%（真實傷害）",
+      "self_burst_dmg_up": "全體必殺傷害 20%（1 回合）",
+      "atk_buff_self": "自身基礎攻擊力 167%，全體攻擊力增加 1 回合"
+    }
+  },
+  "card_037": {
+    "skillHash": "b21b514f97db",
+    "tags": {
+      "self_burst_dmg_up": "自身以外全體必殺傷害 37.5%（1 回合）",
+      "heal_tag": "攻擊力 150% 全體治療"
+    }
+  },
+  "card_038": {
+    "skillHash": "a3957aa71bbd",
+    "tags": {
+      "counter": "被攻擊時攻擊力 216% 反擊 1 次（1 回合）",
+      "taunt": "嘲諷 1 回合，並獲得最大 HP 40% 護盾、變為防禦狀態"
+    }
+  },
+  "card_039": {
+    "skillHash": "1a2e2479d7a2",
+    "tags": {
+      "team_normal_dmg_up": "我方站位 2 普攻傷害 54%（2 回合）",
+      "followup_atk": "我方站位 2 普攻時追加攻擊力 137% 傷害（2 回合）"
+    }
+  },
+  "card_040": {
+    "skillHash": "97a7a9722f7a",
+    "tags": {
+      "burst": "攻擊力 345% 單體傷害",
+      "atk_buff_enemy": "目標受到傷害 13.5%（最多 2 層）",
+      "dot": "攻擊力 86% 持續傷害 4 回合"
+    }
+  },
+  "card_041": {
+    "skillHash": "1fbef3cab0a3",
+    "tags": {
+      "enemy_burst_dmg_up": "敵全體受必殺傷害 13.5%（最多 1 層）",
+      "own_dmg_up": "自身攻擊力 27%（1 回合）",
+      "target_pos": "攻擊力 119% 打敵方站位 2、3、4"
+    }
+  },
+  "card_042": {
+    "skillHash": "473564b3b45b",
+    "tags": {
+      "lifesteal": "自身吸血 50%（1 回合）",
+      "burst": "攻擊力 382% 單體傷害，100% 機率睡眠 2 回合",
+      "enemy_dmg_down": "目標造成傷害 -15%（2 回合）"
+    }
+  },
+  "card_043": {
+    "skillHash": "5802b3ab82dc",
+    "tags": {
+      "burst": "攻擊力 354% 單體傷害，並獲得自身最大 HP 20% 護盾（2 回合）",
+      "counter": "被攻擊時攻擊力 89% 反擊（2 回合）",
+      "taunt": "嘲諷 1 回合，被攻擊後解除"
+    }
+  },
+  "card_044": {
+    "skillHash": "cb22accd29a2",
+    "tags": {
+      "burst": "攻擊力 533% 單體傷害，自身攻擊力 54%（4 回合）",
+      "self_dmg": "自身最大 HP 5% 持續自傷 4 回合"
+    }
+  },
+  "card_045": {
+    "skillHash": "63fc1ed3b760",
+    "tags": {
+      "heal_tag": "攻擊力 100% 全體治療",
+      "hot": "攻擊力 59% 全體持續治療 3 回合",
+      "team_normal_dmg_up": "自身以外全體普攻傷害 27%（3 回合）"
+    }
+  },
+  "card_046": {
+    "skillHash": "ec50898b9520",
+    "tags": {
+      "burst": "攻擊力 406% 單體傷害，自身持續治療最大 HP 10%、護盾最大 HP 20%（4 回合）",
+      "enemy_dmg_down": "目標造成傷害 -8%（4 回合）"
+    }
+  },
+  "card_047": {
+    "skillHash": "19db064f570d",
+    "tags": {
+      "normal_atk": "攻擊力 125% 單體傷害，之後普攻追加攻擊力 98% 追擊（6 回合）",
+      "own_dmg_up": "自身造成傷害 25%（最多 1 層）",
+      "followup_atk": "普攻時追加攻擊力 98% 追擊（6 回合）"
+    }
+  },
+  "card_048": {
+    "skillHash": "e899df745b25",
     "face": {
-      "x": 83,
-      "y": 115,
-      "s": 600,
-      "w": 766,
-      "h": 906
+      "x": 75,
+      "y": 105,
+      "s": 500,
+      "w": 728,
+      "h": 968
     },
     "tags": {
-      "aoe_heal_atk": "攻擊力 27%，全體持續治療 4 回合"
+      "burst": "攻擊力 513% 單體傷害",
+      "hot": "攻擊力 44%，全體持續治療 4 回合",
+      "enemy_burst_dmg_up": "目標受必殺傷害 20%（3 回合）",
+      "aoe_heal_atk": "攻擊力 44%，全體持續治療 4 回合"
+    }
+  },
+  "card_049": {
+    "skillHash": "1cca951d43d4",
+    "tags": {
+      "target_pos": "攻擊力 60% 打敵方站位 2、3、4 各 2 次",
+      "enemy_proc_dmg_up": "敵全體受到傷害 14%（3 回合）",
+      "enemy_dmg_down": "敵全體普攻傷害 -14%（3 回合）",
+      "break_shield": "解除敵全體防禦狀態"
+    }
+  },
+  "card_050": {
+    "skillHash": "08926a9b8203",
+    "tags": {
+      "own_dmg_up": "自身攻擊力 13.5%（3 回合）",
+      "heal_tag": "攻擊力 100% 全體治療",
+      "hot": "攻擊力 51% 全體持續治療 4 回合",
+      "dot": "攻擊力 67% 持續傷害 3 回合"
+    }
+  },
+  "card_051": {
+    "skillHash": "6f97615cfba2",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 173%，全體攻擊力增加 1 回合",
+      "heal_received_up": "全體受持續治療量 27%（4 回合）",
+      "team_dmg_down": "全體受到傷害 -12.5%（2 回合）"
+    }
+  },
+  "card_052": {
+    "skillHash": "bd5a74bff3bc",
+    "tags": {
+      "self_dmg": "自身損失當前 HP 20%（真實傷害）",
+      "target_pos": "攻擊力 82% 打敵方站位 1、2、3，再 82% 打站位 3、4、5",
+      "lifesteal": "自身吸血 50%（3 回合）"
+    }
+  },
+  "card_053": {
+    "skillHash": "a77cb487475b",
+    "tags": {
+      "atk_buff_enemy": "目標受攻擊定位傷害 34%（3 回合）",
+      "cleanse": "自身以外我方攻擊定位必殺冷卻 -1 回合"
+    }
+  },
+  "card_054": {
+    "skillHash": "4c99f1738fdc",
+    "face": {
+      "x": 92,
+      "y": 148,
+      "s": 430,
+      "w": 616,
+      "h": 896
+    },
+    "tags": {
+      "own_dmg_up": "自身攻擊力 27%（3 回合）",
+      "hot": "攻擊力 25%，全體持續治療 3 回合",
+      "aoe_heal_atk": "攻擊力 25%，全體持續治療 3 回合"
+    }
+  },
+  "card_055": {
+    "skillHash": "b5230803fc80",
+    "tags": {
+      "enemy_elem_dmg_up": "目標受水屬性傷害 15%（1 回合）",
+      "shield": "自身受到傷害 -15%（3 回合）",
+      "shield_gain": "自身最大 HP 18%，全體護盾 1 回合"
+    }
+  },
+  "card_056": {
+    "skillHash": "9927beb225f6",
+    "tags": {
+      "break_shield": "解除目標防禦狀態",
+      "enemy_elem_dmg_up": "目標受木屬性傷害 15%（最多 1 層）",
+      "own_dmg_up": "自身造成傷害 13.5%（最多 2 層）",
+      "burst": "攻擊力 345% 單體傷害"
+    }
+  },
+  "card_057": {
+    "skillHash": "59048cc63ee9",
+    "tags": {
+      "enemy_burst_dmg_up": "敵全體受必殺傷害 20%（1 回合）",
+      "atk_buff_self": "我方攻擊、妨礙定位造成傷害 17%（1 回合）",
+      "burst": "攻擊力 345% 單體傷害"
+    }
+  },
+  "card_058": {
+    "skillHash": "307a68fd0af9",
+    "tags": {
+      "trigger": "被攻擊時攻擊力 64% 傷害（2 回合）",
+      "enemy_proc_dmg_up": "敵全體受觸發技傷害 27%（3 回合）",
+      "enemy_dmg_down": "敵全體造成傷害 -10%（1 回合）",
+      "counter": "被攻擊時攻擊力 64% 反擊（2 回合）",
+      "taunt": "嘲諷 1 回合，被攻擊後解除"
+    }
+  },
+  "card_059": {
+    "skillHash": "9e3e07f3e14e",
+    "tags": {
+      "trigger": "攻擊時以攻擊力 127% 治療我方 HP 最低者（3 回合）",
+      "atk_buff_self": "全體造成傷害 10%（3 回合）",
+      "heal_tag": "攻擊力 150% 全體治療",
+      "hot": "攻擊時以攻擊力 127% 治療我方 HP 最低者（3 回合）"
+    }
+  },
+  "card_060": {
+    "skillHash": "d709700730b2",
+    "tags": {
+      "trigger": "自身以外全體攻擊時追加攻擊力 32% 傷害（3 回合）",
+      "atk_buff_self": "自身基礎攻擊力 21%，全體攻擊力增加 3 回合",
+      "team_proc_dmg_up": "全體觸發技傷害 27%（3 回合）",
+      "proc_followup": "自身以外全體攻擊時追加攻擊力 32% 傷害（3 回合）"
+    }
+  },
+  "card_061": {
+    "skillHash": "b0a5ceafbe3c",
+    "tags": {
+      "trigger": "攻擊時追加攻擊力 139% 傷害（3 回合）",
+      "proc_followup": "攻擊時追加攻擊力 139% 傷害（3 回合）",
+      "enemy_elem_dmg_up": "目標受火屬性傷害 5%（3 回合）"
+    }
+  },
+  "card_062": {
+    "skillHash": "1927b5630e44",
+    "tags": {
+      "self_dmg": "自身損失當前 HP 20%（真實傷害）",
+      "atk_buff_enemy": "目標受到傷害 27%（3 回合）",
+      "enemy_elem_dmg_up": "目標受五屬性傷害 12%（3 回合）"
     }
   },
   "card_063": {
@@ -87,7 +491,124 @@
       "h": 744
     },
     "tags": {
+      "self_dmg": "我方全體損失當前 HP 12.5%（真實傷害）",
+      "burst": "攻擊力 419% 單體傷害，全體必殺傷害 21%（2 回合）",
+      "enemy_elem_dmg_up": "敵全體受光屬性傷害 9%（2 回合）",
+      "hot": "自身最大 HP 10%，全體持續治療 2 回合",
       "aoe_heal_atk": "自身最大 HP 10%，全體持續治療 2 回合"
+    }
+  },
+  "card_064": {
+    "skillHash": "e81e34d5592f",
+    "tags": {
+      "proc_followup": "我方攻擊、妨礙定位攻擊時追加攻擊力 34% 持續傷害（1 回合）",
+      "atk_buff_enemy": "敵全體受到傷害 13.5%（最多 2 層）",
+      "dot": "攻擊力 147% 持續傷害 3 回合"
+    }
+  },
+  "card_065": {
+    "skillHash": "b589397222e0",
+    "tags": {
+      "dot": "攻擊力 50% 持續傷害 2 回合",
+      "atk_buff_self": "自身基礎攻擊力 69%，全體攻擊力增加 2 回合",
+      "enemy_dot_dmg_up": "目標受持續傷害 30%（最多 1 層）"
+    }
+  },
+  "card_066": {
+    "skillHash": "97a6092344c4",
+    "tags": {
+      "enemy_dmg_down": "目標造成傷害 -10%（3 回合）",
+      "own_burst_dmg_up": "自身必殺傷害 30%（1 回合）",
+      "burst": "攻擊力 25% 兩次＋攻擊力 345% 單體傷害"
+    }
+  },
+  "card_067": {
+    "skillHash": "e1ae8e7bfc0b",
+    "tags": {
+      "self_burst_dmg_up": "自身以外全體必殺傷害 37.5%（1 回合）",
+      "atk_buff_self": "全體攻擊力 28%（2 回合）",
+      "heal_tag": "攻擊力 150% 全體治療",
+      "hot": "攻擊力 77% 全體持續治療 2 回合"
+    }
+  },
+  "card_068": {
+    "skillHash": "747d2479caa0",
+    "tags": {
+      "burst": "攻擊力 345% 單體傷害",
+      "atk_buff_enemy": "目標受到傷害 30%（1 回合）",
+      "own_dmg_up": "自身攻擊力 30%（4 回合）"
+    }
+  },
+  "card_069": {
+    "skillHash": "712af33cdbb8",
+    "tags": {
+      "team_dot_dmg_up": "全體造成持續傷害 18%（3 回合）",
+      "atk_buff_enemy": "目標受到傷害 17%（3 回合）"
+    }
+  },
+  "card_070": {
+    "skillHash": "2f3915f9c297",
+    "tags": {
+      "atk_buff_self": "全體造成傷害 34%（1 回合）；自身基礎攻擊力 44%，全體攻擊力增加 4 回合（不可疊加）",
+      "heal_tag": "攻擊力 100% 全體治療",
+      "target_pos_cd": "我方站位 5 必殺冷卻 -4 回合，攻擊力 34%（1 回合）"
+    }
+  },
+  "card_071": {
+    "skillHash": "255e61376a44",
+    "tags": {
+      "burst": "攻擊力 345% 單體傷害",
+      "atk_buff_self": "目標受妨礙定位傷害 51%（1 回合）",
+      "self_burst_dmg_up": "我方妨礙定位必殺傷害 31%（1 回合）"
+    }
+  },
+  "card_072": {
+    "skillHash": "121143bd96a5",
+    "tags": {
+      "self_burst_dmg_up": "全體必殺傷害 26%（1 回合）",
+      "enemy_elem_dmg_up": "目標受闇屬性傷害 15%（3 回合）",
+      "taunt": "嘲諷 1 回合，並獲得最大 HP 40% 護盾、變為防禦狀態"
+    }
+  },
+  "card_073": {
+    "skillHash": "eb8f91bdbe03",
+    "tags": {
+      "shield": "自身受到傷害 -28%（1 回合）",
+      "atk_buff_self": "全體造成傷害 17%（3 回合）",
+      "heal_tag": "被攻擊時以自身最大 HP 20% 全體治療（2 回合，觸發 1 次）",
+      "taunt": "嘲諷 1 回合，並變為防禦狀態"
+    }
+  },
+  "card_074": {
+    "skillHash": "a2dfc322aed5",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 173%，全體攻擊力增加 1 回合；我方妨礙定位造成傷害 21%（1 回合）",
+      "heal_received_up": "全體受到治療量 17%（4 回合）"
+    }
+  },
+  "card_075": {
+    "skillHash": "155ea317dbf2",
+    "tags": {
+      "burst": "攻擊力 657% 單體傷害",
+      "own_dmg_up": "自身造成傷害 34%（4 回合）"
+    }
+  },
+  "card_076": {
+    "skillHash": "9688c56f32f3",
+    "tags": {
+      "trigger": "自身以外全體攻擊時追加攻擊力 99% 傷害（1 回合）",
+      "shield": "我方守護定位受必殺傷害 -27%（1 回合）",
+      "proc_followup": "自身以外全體攻擊時追加攻擊力 99% 傷害（1 回合）",
+      "atk_buff_self": "自身以外全體觸發技傷害 34%（1 回合）；自身基礎攻擊力 30%，全體攻擊力增加 1 回合"
+    }
+  },
+  "card_077": {
+    "skillHash": "d0fbc395767f",
+    "tags": {
+      "normal_atk": "攻擊力 125% 單體傷害，之後普攻追加攻擊力 73% 追擊（4 回合）",
+      "team_normal_dmg_up": "我方攻擊、妨礙定位普攻傷害 34%（4 回合）",
+      "own_dmg_up": "自身攻擊力 34%（4 回合）",
+      "followup_atk": "普攻時追加攻擊力 73% 追擊（4 回合）"
     }
   },
   "card_078": {
@@ -100,7 +621,651 @@
       "h": 796
     },
     "tags": {
+      "normal_atk": "攻擊力 50% 單體傷害，之後普攻追加攻擊力 129% 傷害＋攻擊力 25% 全體治療（3 回合）",
+      "followup_atk": "普攻時追加攻擊力 129% 傷害（3 回合）",
+      "enemy_normal_dmg_up": "目標受普攻傷害 34%（最多 1 層）",
+      "heal_down": "目標受治療量 -100%（3 回合）",
       "aoe_heal_atk": "普攻時追加攻擊力 25% 全體治療（效果持續 3 回合）"
+    }
+  },
+  "card_079": {
+    "skillHash": "d7ded7872764",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 105%，全體攻擊力增加 1 回合",
+      "heal_tag": "攻擊力 25% 全體治療",
+      "hot": "攻擊力 56% 全體持續治療 6 回合",
+      "heal_received_up": "全體受到治療量 34%（6 回合）"
+    }
+  },
+  "card_080": {
+    "skillHash": "70f951ad7135",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 81%，全體攻擊力增加 2 回合",
+      "lifesteal": "全體吸血 17%（3 回合）",
+      "taunt": "嘲諷 1 回合，並獲得最大 HP 40% 護盾、變為防禦狀態"
+    }
+  },
+  "card_081": {
+    "skillHash": "29933a8cfa56",
+    "tags": {
+      "atk_buff_self": "我方攻擊定位造成傷害 22%（2 回合）",
+      "shield": "受必殺傷害 -40%、麻痺機率 -100%（2 回合）",
+      "shield_gain": "自身最大 HP 18%，全體護盾 2 回合",
+      "counter": "被攻擊時攻擊力 87% 反擊（2 回合）",
+      "taunt": "嘲諷 2 回合，並變為防禦狀態"
+    }
+  },
+  "card_082": {
+    "skillHash": "2cfa521e4072",
+    "tags": {
+      "heal_tag": "攻擊力 100% 全體治療",
+      "hot": "攻擊力 64% 全體持續治療 4 回合",
+      "atk_buff_self": "我方妨礙定位造成傷害 22%（4 回合）",
+      "team_dmg_down": "全體受到傷害 -12.5%（2 回合）"
+    }
+  },
+  "card_083": {
+    "skillHash": "aee4e4ea1982",
+    "tags": {
+      "heal_tag": "攻擊力 100% 全體治療",
+      "hot": "攻擊力 70% 全體持續治療 2 回合",
+      "enemy_dmg_down": "目標造成傷害 -10%（3 回合）"
+    }
+  },
+  "card_084": {
+    "skillHash": "a932722b3de8",
+    "tags": {
+      "break_shield": "解除目標防禦狀態",
+      "atk_buff_self": "自身基礎攻擊力 51%，全體攻擊力增加 1 回合",
+      "atk_buff_enemy": "目標受到傷害 17%（最多 1 層）"
+    }
+  },
+  "card_085": {
+    "skillHash": "c7dc9829acf0",
+    "tags": {
+      "trigger": "攻擊時目標受觸發技傷害 9%（4 回合），再追加攻擊力 140% 傷害（4 回合）",
+      "enemy_proc_dmg_up": "目標受觸發技傷害 34%（最多 1 層），攻擊時再疊 9%（4 回合）"
+    }
+  },
+  "card_086": {
+    "skillHash": "039e8825f12f",
+    "tags": {
+      "burst": "攻擊力 50% 兩次＋攻擊力 316% 單體傷害",
+      "own_dmg_up": "自身造成傷害 20%（最多 2 層）"
+    }
+  },
+  "card_087": {
+    "skillHash": "28ff8f4a0f02",
+    "tags": {
+      "atk_support": "攻擊力 100% 單體傷害，全體必殺傷害 25%、自身基礎攻擊力 137% 增加全體攻擊力（1 回合）",
+      "self_burst_dmg_up": "全體必殺傷害 25%（1 回合）",
+      "atk_buff_self": "自身基礎攻擊力 137%，全體攻擊力增加 1 回合；我方攻擊、守護、妨礙定位必殺時自身以外全體攻擊力 46%（1 回合）"
+    }
+  },
+  "card_088": {
+    "skillHash": "136f4796a664",
+    "tags": {
+      "target_pos": "攻擊力 123% 打敵方站位 1、3、5",
+      "dot": "攻擊力 31% 持續傷害敵方站位 1、3、5（4 回合）",
+      "own_dmg_up": "自身攻擊力 34%（最多 1 層）"
+    }
+  },
+  "card_089": {
+    "skillHash": "1bd6e686545f",
+    "tags": {
+      "trigger": "自身觸發技傷害 68%（4 回合），攻擊時以攻擊力 126% 治療自身（4 回合）"
+    }
+  },
+  "card_090": {
+    "skillHash": "d5a1796b73b4",
+    "tags": {
+      "shield_gain": "自身最大 HP 35% 自身護盾（2 回合），自身最大 HP 6% 全體護盾（4 回合）",
+      "own_normal_dmg_up": "自身普攻傷害 68%（3 回合）",
+      "taunt": "嘲諷 1 回合，並變為防禦狀態"
+    }
+  },
+  "card_091": {
+    "skillHash": "17e16aca56fb",
+    "tags": {
+      "normal_atk": "普攻時追加攻擊力 49% 追擊（4 回合）及攻擊力 80% 追擊（3 回合）",
+      "enemy_normal_dmg_up": "自身以外全體攻擊時目標受普攻傷害 4.5%（最多 8 層，3 回合）",
+      "followup_atk": "普攻時追加攻擊力 49% 追擊（4 回合）及攻擊力 80% 追擊（3 回合）"
+    }
+  },
+  "card_092": {
+    "skillHash": "e7e2562afad0",
+    "tags": {
+      "atk_support": "攻擊力 100% 單體傷害，自身基礎攻擊力 58% 增加全體攻擊力（3 回合）",
+      "team_normal_dmg_up": "自身以外全體普攻傷害 34%（最多 1 層）",
+      "atk_buff_self": "自身基礎攻擊力 58%，全體攻擊力增加 3 回合",
+      "atk_buff_enemy": "目標受攻擊、妨礙定位傷害 12%（3 回合）"
+    }
+  },
+  "card_093": {
+    "skillHash": "28b1ef5ac2a6",
+    "tags": {
+      "normal_atk": "攻擊力 125% 單體傷害，之後普攻追加攻擊力 130% 追擊（4 回合）",
+      "own_dmg_up": "自身攻擊力 51%（4 回合）",
+      "own_normal_dmg_up": "自身普攻傷害 68%（最多 1 層）",
+      "followup_atk": "普攻時追加攻擊力 130% 追擊（4 回合）"
+    }
+  },
+  "card_094": {
+    "skillHash": "7addec01f9c3",
+    "tags": {
+      "trigger": "攻擊時以攻擊力 73% 全體治療（3 回合）",
+      "heal_tag": "攻擊力 50% 全體治療",
+      "hot": "攻擊力 25% 全體持續治療 3 回合",
+      "team_proc_dmg_up": "全體觸發技傷害 68%（3 回合）"
+    }
+  },
+  "card_095": {
+    "skillHash": "b509763b7322",
+    "tags": {
+      "trigger": "攻擊時追加攻擊力 118% 傷害（3 回合）；必殺時追加攻擊力 118% 傷害（6 回合，不可疊加）",
+      "own_proc_dmg_up": "自身觸發技傷害 68%（最多 1 層）",
+      "proc_followup": "攻擊時追加攻擊力 118% 傷害（3 回合）"
+    }
+  },
+  "card_096": {
+    "skillHash": "db2dda1ad183",
+    "tags": {
+      "trigger": "我方攻擊、妨礙定位攻擊時追加攻擊力 58% 傷害（3 回合）",
+      "atk_buff_self": "全體造成傷害 17%（3 回合）；自身基礎攻擊力 17%，全體攻擊力增加 3 回合",
+      "proc_followup": "我方攻擊、妨礙定位攻擊時追加攻擊力 58% 傷害（3 回合）"
+    }
+  },
+  "card_097": {
+    "skillHash": "2610e50ddbb7",
+    "tags": {
+      "heal_tag": "攻擊力 140% 全體治療",
+      "hot": "攻擊力 54% 全體持續治療 4 回合",
+      "team_normal_dmg_up": "我方攻擊、妨礙定位普攻傷害 43%（4 回合）"
+    }
+  },
+  "card_098": {
+    "skillHash": "823f1c976f26",
+    "tags": {
+      "self_dmg": "自身損失當前 HP 20%（真實傷害）",
+      "target_pos": "攻擊力 50% 打敵方站位 1～5，再 50% 打站位 5～1",
+      "enemy_elem_dmg_up": "敵全體受闇屬性傷害 22%（1 回合）",
+      "break_shield": "普攻解除目標防禦狀態"
+    }
+  },
+  "card_099": {
+    "skillHash": "8fa086fde338",
+    "tags": {
+      "target_pos": "攻擊力 20% 打敵方站位 1～5",
+      "self_burst_dmg_up": "自身以外全體必殺傷害 25%（1 回合）",
+      "atk_buff_self": "自身基礎攻擊力 173%，全體攻擊力增加 1 回合",
+      "atk_support": "攻擊力 20% 打敵方站位 1～5，自身基礎攻擊力 173% 增加全體攻擊力（1 回合）"
+    }
+  },
+  "card_100": {
+    "skillHash": "c003007b5b2a",
+    "tags": {
+      "burst": "攻擊力 345% 單體傷害",
+      "enemy_burst_dmg_up": "敵全體受必殺傷害 15%（最多 2 層）",
+      "own_dmg_up": "自身攻擊力 34%（4 回合）"
+    }
+  },
+  "card_101": {
+    "skillHash": "0f9900adcb64",
+    "tags": {
+      "dot": "攻擊力 180% 持續傷害敵方站位 2、4（1 回合）",
+      "target_pos": "攻擊力 54% 打敵方站位 2、4",
+      "enemy_dot_dmg_up": "敵全體受持續傷害 34%（1 回合）",
+      "atk_buff_enemy": "敵方站位 2、4 被攻擊時受到傷害 4%（1 回合）"
+    }
+  },
+  "card_102": {
+    "skillHash": "c54bc9867798",
+    "face": {
+      "x": 83,
+      "y": 115,
+      "s": 600,
+      "w": 766,
+      "h": 906
+    },
+    "tags": {
+      "normal_atk": "攻擊力 75% 單體傷害，之後普攻追加攻擊力 90% 追擊（4 回合）",
+      "followup_atk": "普攻時追加攻擊力 90% 追擊（4 回合）",
+      "hot": "攻擊力 27%，全體持續治療 4 回合",
+      "team_dmg_down": "全體受到傷害 -7%（4 回合）",
+      "aoe_heal_atk": "攻擊力 27%，全體持續治療 4 回合"
+    }
+  },
+  "card_103": {
+    "skillHash": "f7157f0ca388",
+    "tags": {
+      "burst": "攻擊力 273% 單體傷害",
+      "own_burst_dmg_up": "自身必殺傷害 52%（1 回合）",
+      "own_dmg_up": "自身造成傷害 34%（最多 1 層）",
+      "enemy_elem_dmg_up": "目標受光屬性傷害 14%（最多 1 層）"
+    }
+  },
+  "card_104": {
+    "skillHash": "fecbde3f4046",
+    "tags": {
+      "dot": "攻擊力 66% 持續傷害 3 回合",
+      "enemy_dot_dmg_up": "敵全體受持續傷害 17%（3 回合）",
+      "shield": "自身受到傷害 -15%、最大 HP 20% 護盾（1 回合）",
+      "taunt": "嘲諷 1 回合，並變為防禦狀態"
+    }
+  },
+  "card_105": {
+    "skillHash": "2d81bd2d0467",
+    "tags": {
+      "force_taunt": "使目標嘲諷 1 回合",
+      "target_pos": "攻擊力 191% 打敵方站位 1、2",
+      "self_burst_dmg_up": "全體必殺傷害 26%（最多 1 層）",
+      "atk_buff_enemy": "目標受到傷害 17%（最多 1 層）"
+    }
+  },
+  "card_106": {
+    "skillHash": "9206df08a21b",
+    "tags": {
+      "trigger": "自身以外全體觸發技傷害 31%（2 回合）",
+      "team_proc_dmg_up": "自身以外全體觸發技傷害 31%（2 回合）",
+      "atk_buff_self": "自身基礎攻擊力 69%，全體攻擊力增加 2 回合",
+      "heal_tag": "攻擊力 21% 全體治療",
+      "heal_received_up": "全體受到治療量 26%（2 回合）"
+    }
+  },
+  "card_107": {
+    "skillHash": "773bc1781d85",
+    "tags": {
+      "trigger": "攻擊時追加攻擊力 73% 打敵方站位 1、3、5（4 回合）",
+      "target_pos": "攻擊時追加攻擊力 73% 打敵方站位 1、3、5（4 回合）"
+    }
+  },
+  "card_108": {
+    "skillHash": "7214f7ae8fd6",
+    "tags": {
+      "heal_tag": "攻擊力 135% 全體治療；被攻擊時以攻擊力 27% 治療自身（4 回合）",
+      "hot": "攻擊力 42% 全體持續治療 4 回合",
+      "atk_buff_self": "全體攻擊力 28%（4 回合）",
+      "self_burst_dmg_up": "自身以外全體必殺傷害 40%（1 回合）",
+      "own_burst_dmg_up": "自身必殺傷害 40%（4 回合）"
+    }
+  },
+  "card_109": {
+    "skillHash": "9d0455103249",
+    "tags": {
+      "team_dot_dmg_up": "全體造成持續傷害 34%（4 回合）",
+      "atk_buff_self": "自身基礎攻擊力 40%（1 回合）＋33%（4 回合），全體攻擊力增加",
+      "proc_followup": "我方攻擊、妨礙定位攻擊時追加攻擊力 43% 持續傷害（4 回合）"
+    }
+  },
+  "card_110": {
+    "skillHash": "9a3462dd3f64",
+    "tags": {
+      "normal_atk": "攻擊力 100% 單體傷害，之後普攻追加攻擊力 87% 追擊（3 回合）",
+      "followup_atk": "普攻時自身普攻傷害 18%（最多 4 層），再追加攻擊力 87% 追擊（3 回合）",
+      "own_dmg_up": "自身攻擊力 34%（3 回合）"
+    }
+  },
+  "card_111": {
+    "skillHash": "e383877defc3",
+    "tags": {
+      "burst": "攻擊力 273% 單體傷害；之後必殺額外觸發攻擊力 125%，第二次起再加 150%",
+      "own_burst_dmg_up": "自身必殺傷害 30%（最多 2 層）"
+    }
+  },
+  "card_112": {
+    "skillHash": "00a271fe2954",
+    "tags": {
+      "normal_atk": "攻擊力 100% 單體傷害，之後普攻追加攻擊力 87% 追擊（3 回合）",
+      "followup_atk": "普攻時追加攻擊力 87% 追擊（3 回合）",
+      "atk_buff_self": "目標受妨礙定位傷害 22%（3 回合）",
+      "own_normal_dmg_up": "自身普攻傷害 68%（最多 1 層）"
+    }
+  },
+  "card_113": {
+    "skillHash": "0fed78c4174d",
+    "tags": {
+      "self_burst_dmg_up": "全體必殺傷害 26%（1 回合）",
+      "heal_tag": "攻擊力 100% 全體治療",
+      "hot": "攻擊力 47% 全體持續治療 3 回合"
+    }
+  },
+  "card_114": {
+    "skillHash": "373ea856a78a",
+    "tags": {
+      "self_dmg": "自身損失當前 HP 20%（真實傷害）",
+      "team_normal_dmg_up": "我方攻擊、妨礙定位普攻傷害 40%（2 回合）",
+      "atk_buff_self": "全體造成傷害 26%（2 回合）；自身基礎攻擊力 49%，全體攻擊力增加 3 回合"
+    }
+  },
+  "card_115": {
+    "skillHash": "82d0d9b17b04",
+    "tags": {
+      "target_pos": "攻擊力 15% 打敵方站位 1、3、5，攻擊時再追加 47%（4 回合）",
+      "trigger": "攻擊時追加攻擊力 47% 打敵方站位 1、3、5（4 回合）",
+      "proc_followup": "攻擊時追加攻擊力 47% 打敵方站位 1、3、5（4 回合）",
+      "enemy_proc_dmg_up": "我方攻擊、妨礙定位攻擊時目標受觸發技傷害 25%（1 回合，效果持續 4 回合）"
+    }
+  },
+  "card_116": {
+    "skillHash": "b469ef9eff24",
+    "face": {
+      "x": 112,
+      "y": 85,
+      "s": 520,
+      "w": 704,
+      "h": 862
+    },
+    "tags": {
+      "break_shield": "解除敵全體防禦狀態",
+      "target_pos": "攻擊力 119% 打敵方站位 1、2、4、5",
+      "hot": "攻擊力 60%，全體持續治療 2 回合",
+      "aoe_heal_atk": "攻擊力 60%，全體持續治療 2 回合"
+    }
+  },
+  "card_117": {
+    "skillHash": "3bb78d50069f",
+    "tags": {
+      "atk_buff_enemy": "敵全體受到傷害 26%（1 回合）",
+      "atk_buff_self": "自身基礎攻擊力 137%，全體攻擊力增加 1 回合",
+      "team_dmg_down": "全體受到傷害 -7%（3 回合）"
+    }
+  },
+  "card_118": {
+    "skillHash": "44409f60b31e",
+    "tags": {
+      "normal_atk": "攻擊力 50% 單體傷害，之後普攻追加攻擊力 99% 追擊（3 回合）及 159% 追擊（2 回合）",
+      "followup_atk": "普攻時追加攻擊力 99% 追擊（3 回合）及攻擊力 159% 追擊（2 回合）",
+      "team_normal_dmg_up": "全體普攻傷害 40%（3 回合）"
+    }
+  },
+  "card_119": {
+    "skillHash": "8daa651e8bc0",
+    "tags": {
+      "dot": "攻擊力 182% 持續傷害 3 回合",
+      "team_dot_dmg_up": "全體造成持續傷害 34%（最多 1 層）",
+      "own_dmg_up": "自身攻擊力 34%（最多 1 層）"
+    }
+  },
+  "card_120": {
+    "skillHash": "8ad7261dc8dd",
+    "tags": {
+      "burst": "攻擊力 406% 單體傷害，之後清除激發潛能的必殺傷害層數",
+      "atk_buff_self": "全體造成傷害 17%（2 回合）"
+    }
+  },
+  "card_121": {
+    "skillHash": "2181532559a8",
+    "tags": {
+      "lifesteal": "我方攻擊、妨礙定位吸血 51%（4 回合）",
+      "heal_tag": "自身最大 HP 45% 全體治療",
+      "heal_received_up": "我方守護、治療、輔助定位受到治療量 34%（4 回合）",
+      "atk_down": "目標攻擊力 -15%（2 回合）"
+    }
+  },
+  "card_122": {
+    "skillHash": "2df9eeba34e5",
+    "tags": {
+      "heal_tag": "攻擊力 80% 全體治療；攻擊時以攻擊力 61% 全體治療（4 回合）",
+      "hot": "攻擊力 20% 全體持續治療 4 回合",
+      "heal_received_up": "全體受到治療量 17%（4 回合）"
+    }
+  },
+  "card_123": {
+    "skillHash": "9fe2980b28fb",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 44%，全體攻擊力增加 4 回合；全體造成傷害 17%（4 回合）",
+      "team_normal_dmg_up": "全體普攻傷害 34%（4 回合）"
+    }
+  },
+  "card_124": {
+    "skillHash": "6db5fdeed2d9",
+    "tags": {
+      "target_pos": "攻擊力 10% 打敵方站位 1～5，攻擊時再追加 31%（3 回合）",
+      "trigger": "攻擊時追加攻擊力 31% 打敵方站位 1～5（3 回合）",
+      "team_proc_dmg_up": "我方攻擊、妨礙定位觸發技傷害 42.5%（3 回合）",
+      "proc_followup": "攻擊時追加攻擊力 31% 打敵方站位 1～5（3 回合）",
+      "break_shield": "普攻解除敵全體防禦狀態"
+    }
+  },
+  "card_125": {
+    "skillHash": "5f4c58c3a012",
+    "tags": {
+      "lifesteal": "自身吸血 25%（4 回合）"
+    }
+  },
+  "card_126": {
+    "skillHash": "afad1fd1befe",
+    "tags": {
+      "taunt": "嘲諷 1 回合，並獲得最大 HP 40% 護盾、防禦減傷 10%、變為防禦狀態"
+    }
+  },
+  "card_127": {
+    "skillHash": "f27c5c5389e7",
+    "tags": {
+      "heal_tag": "攻擊力 182% 全體治療",
+      "hot": "攻擊力 47% 全體持續治療 2 回合"
+    }
+  },
+  "card_128": {
+    "skillHash": "014ba8d8895c",
+    "tags": {
+      "burst": "攻擊力 316% 單體傷害"
+    }
+  },
+  "card_129": {
+    "skillHash": "b61787f7adc0",
+    "tags": {}
+  },
+  "card_130": {
+    "skillHash": "9a0c9203563a",
+    "tags": {
+      "burst": "攻擊力 616% 單體傷害",
+      "break_shield": "解除目標防禦狀態"
+    }
+  },
+  "card_131": {
+    "skillHash": "c78bf6e35740",
+    "tags": {
+      "heal_down": "目標受回復量 -100%（2 回合）"
+    }
+  },
+  "card_132": {
+    "skillHash": "f241d9e06989",
+    "tags": {
+      "aoe": "攻擊力 173% 全體傷害",
+      "atk_buff_enemy": "敵全體受到傷害 8%（1 回合）"
+    }
+  },
+  "card_133": {
+    "skillHash": "9bd84eec1b91",
+    "tags": {
+      "aoe": "攻擊力 203% 全體傷害"
+    }
+  },
+  "card_134": {
+    "skillHash": "94f33107c0dc",
+    "tags": {
+      "atk_buff_enemy": "目標受到傷害 12%（2 回合）",
+      "break_shield": "普攻解除目標防禦狀態，再以攻擊力 100% 傷害"
+    }
+  },
+  "card_135": {
+    "skillHash": "f1f418f09b53",
+    "tags": {}
+  },
+  "card_136": {
+    "skillHash": "85d657869670",
+    "tags": {
+      "burst": "攻擊力 345% 單體傷害",
+      "atk_down": "目標攻擊力 -15%（2 回合）"
+    }
+  },
+  "card_137": {
+    "skillHash": "739b98494695",
+    "tags": {
+      "heal_down": "目標受回復量 -100%（3 回合）",
+      "atk_buff_self": "自身基礎攻擊力 154%，全體攻擊力增加 1 回合"
+    }
+  },
+  "card_138": {
+    "skillHash": "09626f7d94ff",
+    "tags": {
+      "counter": "全體被攻擊時攻擊力 73% 反擊（1 回合）",
+      "team_dmg_down": "全體受到傷害 -9%（1 回合）"
+    }
+  },
+  "card_139": {
+    "skillHash": "31e64e3b0492",
+    "face": {
+      "x": 160,
+      "y": 165,
+      "s": 460,
+      "w": 740,
+      "h": 882
+    },
+    "tags": {
+      "shield": "我方守護定位受到傷害 -10%（4 回合）",
+      "heal_tag": "攻擊力 100% 全體治療",
+      "hot": "攻擊力 64% 全體持續治療 4 回合",
+      "aoe_heal_atk": "攻擊力 100% 全體治療，再加攻擊力 64% 持續治療 4 回合"
+    }
+  },
+  "card_140": {
+    "skillHash": "39bd4c0443dd",
+    "tags": {
+      "normal_atk": "攻擊力 100% 單體傷害，之後普攻追加攻擊力 82% 追擊（4 回合）",
+      "own_normal_dmg_up": "自身普攻傷害 54%（4 回合）",
+      "followup_atk": "普攻時追加攻擊力 82% 追擊（4 回合）"
+    }
+  },
+  "card_141": {
+    "skillHash": "64f7830aa959",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 145%，全體攻擊力增加 1 回合",
+      "heal_received_up": "全體受持續治療量 41%（3 回合）"
+    }
+  },
+  "card_142": {
+    "skillHash": "dd35229f32c6",
+    "tags": {
+      "dot": "攻擊時追加攻擊力 34% 持續傷害（3 回合）",
+      "heal_tag": "攻擊力 90% 全體治療",
+      "hot": "攻擊力 75% 全體持續治療 2 回合"
+    }
+  },
+  "card_143": {
+    "skillHash": "7bdebfc06541",
+    "tags": {
+      "taunt": "嘲諷 1 回合，並變為防禦狀態",
+      "team_burst_dmg_down": "全體受必殺傷害 -11%（2 回合）"
+    }
+  },
+  "card_144": {
+    "skillHash": "5fee7e395f87",
+    "tags": {
+      "lifesteal": "自身吸血 25%（4 回合）"
+    }
+  },
+  "card_145": {
+    "skillHash": "8520f8ef3f3c",
+    "tags": {
+      "shield": "最大 HP 40% 自身護盾、防禦減傷 10%（1 回合）",
+      "taunt": "嘲諷 1 回合，並變為防禦狀態"
+    }
+  },
+  "card_146": {
+    "skillHash": "ba8e3c92cc3d",
+    "tags": {
+      "heal_tag": "攻擊力 182% 全體治療",
+      "hot": "攻擊力 47% 全體持續治療 2 回合"
+    }
+  },
+  "card_147": {
+    "skillHash": "56f69f52e083",
+    "tags": {}
+  },
+  "card_148": {
+    "skillHash": "0fcbe76344c4",
+    "tags": {
+      "atk_buff_self": "自身基礎攻擊力 102%，全體攻擊力增加 2 回合"
+    }
+  },
+  "card_149": {
+    "skillHash": "f09cfe09b5f5",
+    "tags": {
+      "burst": "攻擊力 616% 單體傷害",
+      "break_shield": "解除目標防禦狀態"
+    }
+  },
+  "card_150": {
+    "skillHash": "0fabe7333f35",
+    "tags": {
+      "heal_down": "目標受回復量 -100%（2 回合）"
+    }
+  },
+  "card_151": {
+    "skillHash": "97f7c9dc73aa",
+    "tags": {
+      "atk_buff_enemy": "敵全體受到傷害 8%（1 回合）",
+      "aoe": "攻擊力 173% 全體傷害"
+    }
+  },
+  "card_152": {
+    "skillHash": "505b0b0142f5",
+    "tags": {
+      "aoe": "攻擊力 203% 全體傷害"
+    }
+  },
+  "card_153": {
+    "skillHash": "e085fda7e64c",
+    "tags": {
+      "atk_buff_enemy": "目標受到傷害 12%（2 回合）"
+    }
+  },
+  "card_154": {
+    "skillHash": "e69ecf8ee760",
+    "tags": {}
+  },
+  "card_155": {
+    "skillHash": "0725b8755a45",
+    "tags": {
+      "atk_buff_enemy": "目標受到傷害 17%（2 回合）",
+      "enemy_elem_dmg_up": "目標受五屬性傷害 15%（2 回合）",
+      "atk_buff_self": "自身基礎攻擊力 79%，全體攻擊力增加 2 回合",
+      "atk_support": "攻擊力 100% 單體傷害，自身基礎攻擊力 79% 增加全體攻擊力（2 回合）",
+      "self_burst_dmg_up": "潛能 6：全體必殺傷害 5%"
+    }
+  },
+  "card_156": {
+    "skillHash": "bc99189ba13a",
+    "tags": {
+      "burst": "攻擊力 360% 單體傷害",
+      "own_burst_dmg_up": "自身必殺傷害 30%（最多 2 層）",
+      "enemy_elem_dmg_up": "目標受木屬性傷害 15%（最多 1 層）",
+      "own_dmg_up": "自身造成傷害 25%（最多 1 層）"
+    }
+  },
+  "card_157": {
+    "skillHash": "4ce220952fe0",
+    "tags": {
+      "atk_buff_self": "全體攻擊力 23%（3 回合）",
+      "heal_tag": "攻擊力 50% 全體治療",
+      "hot": "攻擊力 64% 全體持續治療 3 回合"
+    }
+  },
+  "card_158": {
+    "skillHash": "42b791c7e5e2",
+    "tags": {
+      "normal_atk": "攻擊力 100% 單體傷害，之後普攻追加攻擊力 87% 追擊（3 回合）",
+      "enemy_normal_dmg_up": "目標受普攻傷害 34%（最多 1 層）",
+      "followup_atk": "普攻時追加攻擊力 87% 追擊（3 回合）；我方攻擊、妨礙定位普攻時追加攻擊力 15% 傷害（3 回合）"
+    }
+  },
+  "card_159": {
+    "skillHash": "7999449a364a",
+    "tags": {
+      "atk_buff_enemy": "目標受到傷害 16%（2 回合）",
+      "heal_down": "目標受回復量 -100%（3 回合）"
     }
   }
 }
