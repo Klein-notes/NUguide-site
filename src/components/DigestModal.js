@@ -13,16 +13,45 @@ import { loadJSON, resolveAsset } from '../core/dataLoader.js';
 import { openModal } from './Modal.js';
 import { showCardInfoModal } from './CardInfoModal.js';
 import { highlightTagLabel } from './TagPicker.js';
+import { sanitizeNoteHtml } from '../core/sanitizeNote.js';
 
 const DIGEST_PATH = 'data/skill-digest.json';
 
-function escapeHtml(text) {
-  return String(text).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+// 精簡內容可以是純文字，或站主在後台上過色的 HTML（只留顏色，sanitizeNote.js 過濾）。
+// 百分比數字（例如 25%、12.5%）預設金色粗體；站主手動上過色的字以手動的為準。
+const PCT_RE = /\d+(?:\.\d+)?%/g;
+export function colorizeDigest(root, className = 'dg-pc') {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const texts = [];
+  for (let n = walker.nextNode(); n; n = walker.nextNode()) texts.push(n);
+  for (const node of texts) {
+    let colored = false;
+    for (let el = node.parentElement; el && el !== root; el = el.parentElement) {
+      if (el.style.color || el.getAttribute('color') || el.classList.contains(className)) { colored = true; break; }
+    }
+    if (colored) continue;
+    const text = node.nodeValue;
+    PCT_RE.lastIndex = 0;
+    if (!PCT_RE.test(text)) continue;
+    const frag = document.createDocumentFragment();
+    let last = 0;
+    text.replace(PCT_RE, (m, offset) => {
+      if (offset > last) frag.appendChild(document.createTextNode(text.slice(last, offset)));
+      const span = document.createElement('span');
+      span.className = className;
+      span.dataset.auto = '1';
+      span.textContent = m;
+      frag.appendChild(span);
+      last = offset + m.length;
+      return m;
+    });
+    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    node.replaceWith(frag);
+  }
 }
-
-// 百分比數字（例如 25%、12.5%）用金色粗體
-function digestTextHtml(text) {
-  return escapeHtml(text).replace(/\d+(?:\.\d+)?%/g, (m) => `<span class="dg-pc">${m}</span>`);
+export function renderDigestText(el, value) {
+  el.innerHTML = sanitizeNoteHtml(value);
+  colorizeDigest(el);
 }
 
 // 沒有 face 的卡（站主 2026-12-08 定）：先置中——正方形邊長等於原圖寬，水平、
@@ -105,8 +134,11 @@ export async function openDigestModal({ cards, tagIds, infoMaps }) {
       const text = document.createElement('span');
       text.className = 'dg-text';
       const value = entry.tags && entry.tags[tagId];
-      text.innerHTML = value ? digestTextHtml(value) : '尚未整理';
-      line.append(label, text);
+      if (value) renderDigestText(text, value);
+      else text.textContent = '尚未整理';
+      // 免疫系列（站主 12-08）：只顯示 Tag，不寫內容
+      if (tag && tag.group === 'immune') line.append(label);
+      else line.append(label, text);
       content.appendChild(line);
     }
 
