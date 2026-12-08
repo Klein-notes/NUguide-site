@@ -2387,7 +2387,7 @@
     "skillHash": "e085fda7e64c",
     "tags": {
       "atk_buff_enemy": "目標受到傷害 12%（2 回合）",
-      "break_shield": "必殺技說明沒有寫，效果來自被動或其他技能"
+      "break_shield": "普攻解除目標防禦狀態，再以攻擊力 100% 傷害"
     },
     "face": {
       "x": 173,
@@ -2396,7 +2396,10 @@
       "w": 576,
       "h": 650,
       "manual": true
-    }
+    },
+    "manual": [
+      "break_shield"
+    ]
   },
   "card_154": {
     "skillHash": "e69ecf8ee760",
