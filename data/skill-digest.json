@@ -2107,7 +2107,7 @@
     "skillHash": "94f33107c0dc",
     "tags": {
       "atk_buff_enemy": "目標受到傷害 12%（2 回合）",
-      "break_shield": "普攻解除目標防禦狀態，再以攻擊力 100% 傷害"
+      "break_shield": "<span style=\"color: rgb(79, 200, 176);\">普攻&nbsp;</span>解除目標防禦狀態，再以攻擊力 100% 傷害"
     },
     "face": {
       "x": 262,
@@ -2116,7 +2116,10 @@
       "w": 828,
       "h": 890,
       "manual": true
-    }
+    },
+    "manual": [
+      "break_shield"
+    ]
   },
   "card_135": {
     "skillHash": "f1f418f09b53",
@@ -2387,7 +2390,7 @@
     "skillHash": "e085fda7e64c",
     "tags": {
       "atk_buff_enemy": "目標受到傷害 12%（2 回合）",
-      "break_shield": "普攻解除目標防禦狀態，再以攻擊力 100% 傷害"
+      "break_shield": "<span style=\"color: rgb(79, 200, 176);\">普攻&nbsp;</span>解除目標防禦狀態，再以攻擊力 100% 傷害"
     },
     "face": {
       "x": 173,
