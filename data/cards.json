@@ -3308,7 +3308,7 @@
     ],
     "ultimateSkill": "<p>使我方全體觸發技傷害增加 68%（ 3回合）</p><p>使我方全體攻擊力增加 17%（ 3回合）</p><p>再以攻擊力 80% 進行持續治療（ 3回合）</p><p>使自身獲得《雪融之時》</p><p>若自身已擁有《雪融之時》時，則必殺時再使自身獲得《暖陽照耀》。</p><p><br></p><p>［冷卻時間：3 回合］</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">《雪融之時》：</span></p><p>獲得後，下次 <span style=\"color: rgb(79, 200, 176);\">防禦</span> 時，觸發「以自身最大HP 15% 使我方全體獲得 <span style=\"color: rgb(79, 200, 176);\">護盾</span>，並移除自身的《雪融之時》」【不可疊加】</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">《暖陽照耀》：</span></p><p>獲得後，下次 <span style=\"color: rgb(79, 200, 176);\">被攻擊</span> 時，觸發「以自身最大HP 17% 對我方全體進行 <span style=\"color: rgb(79, 200, 176);\">治療</span>，並移除自身的《暖陽照耀》」【不可疊加】</p>",
     "image": "assets/img/cards/card_160.png",
-    "imageZoom": 1.39,
+    "imageZoom": 1.42,
     "imageOffsetX": 0.5169433646682037,
     "imageOffsetY": 0.2906349068320622,
     "sortOrder": 129
