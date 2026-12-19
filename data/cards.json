@@ -3312,5 +3312,25 @@
     "imageOffsetX": 0.5169433646682037,
     "imageOffsetY": 0.2906349068320622,
     "sortOrder": 129
+  },
+  {
+    "id": "card_161",
+    "name": "雪焰銘心",
+    "characterId": "char_08",
+    "rarityId": "ssr",
+    "classId": "atk",
+    "elementId": "dark",
+    "cd": 3,
+    "tags": [
+      "dot",
+      "atk_buff_enemy",
+      "proc_followup"
+    ],
+    "ultimateSkill": "<p>使敵方全體受到傷害增加 25%（4回合）</p><p>以攻擊力 100% 對目標造成傷害</p><p>再以攻擊力 346% 對目標造成持續傷害（1回合）</p><p>再使我方全體定位 <span style=\"color: rgb(79, 200, 176);\">攻擊與妨礙</span> 的角色獲得「攻擊時，觸發『以攻擊力 51% 對目標造成持續傷害（ 2回合）』（1回合）」</p><p><br></p><p>［冷卻時間：3回合］</p>",
+    "image": "assets/img/cards/card_161.png",
+    "imageZoom": 1.56,
+    "imageOffsetX": 0.4849955301957314,
+    "imageOffsetY": 0.5321417629551821,
+    "sortOrder": 130
   }
 ]
