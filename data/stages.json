@@ -2686,5 +2686,42 @@
     ],
     "rowBreak": false,
     "sortOrder": 8.2
+  },
+  {
+    "id": "stage_8_3_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "8 - 3",
+    "title": "忘卻遺跡 第 24 季 8 - 3",
+    "enemies": [
+      {
+        "name": "青年執事",
+        "note": "反擊傷害",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_8_3_3_0_青年執事.png",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5885586856740583,
+        "imageOffsetY": 0.4856164512551168
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3jh3z8kpyq\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十四季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR不能過</p><p><br></p><p>不用帶坦，<span style=\"color: rgb(79, 200, 176);\">第3位放隻血厚的輔助</span>吧，如果會被打死可以考慮兔伊那種輔助坦</p><p>由於有反擊+減療機制，加上打護盾的特殊機制，<span style=\"color: rgb(79, 200, 176);\">可以考慮雙輔助</span> 增加輔助量和補量</p><p><br></p><p>推薦以 <span style=\"color: rgb(201, 164, 92);\">強輔助</span><span style=\"color: rgb(79, 200, 176);\">+1隻大炮+易傷/普攻/下毒/觸發 </span>的混合隊伍來打護盾</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T5、11、17",
+        "col2": "1、2、4、5 防禦（第3位被打）"
+      },
+      {
+        "col1": "T6、12、19",
+        "col2": "（第3位破防一擊）"
+      },
+      {
+        "col1": "T8、14、20",
+        "col2": "打掉護盾，輸出強度一定要夠<br>・必殺會令執事受到傷害減少20%<br>・<span style=\"color: rgb(79, 200, 176);\">推薦易傷/普攻角 or 多輔助搭大炮</span><br>・<span style=\"color: rgb(226, 96, 79);\">先普攻後必殺&nbsp;</span>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 8.3
   }
 ]
