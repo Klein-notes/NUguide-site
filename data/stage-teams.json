@@ -469,5 +469,21 @@
         ]
       }
     ]
+  },
+  {
+    "stageId": "stage__01_6",
+    "teams": [
+      {
+        "name": "全R卡",
+        "note": "https://youtu.be/FCjjikjmRhc",
+        "members": [
+          "card_148",
+          "card_151",
+          "card_147",
+          "card_150",
+          "card_146"
+        ]
+      }
+    ]
   }
 ]
