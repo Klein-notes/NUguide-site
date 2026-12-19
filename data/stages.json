@@ -2563,5 +2563,46 @@
     ],
     "rowBreak": false,
     "sortOrder": 2
+  },
+  {
+    "id": "stage__03_6",
+    "chapter": "隕石風暴 高難",
+    "order": "決心-03",
+    "title": "隕石風暴 高難 決心-03",
+    "enemies": [
+      {
+        "name": "遠古守衛者",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__03_6_0_遠古守衛者.png",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.4105294545491536,
+        "imageOffsetY": 0.5496885216093633
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hzk197i0t\" rel=\"noopener noreferrer\" target=\"_blank\">隕石風暴高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【 遠古守衛者 】</span></p><p>受到 攻擊，會以20%攻擊力 反擊 我方全體</p><p>受到 必殺，「攻擊力增加 1%（最多 50 層）」加 5 層</p><p>受到 普攻，「攻擊力增加 1%（最多 50 層）」減 2 層</p><p><br></p><p>我方 防禦，會令自身降攻 2%（最多 50 層）</p><p><br></p><p>建議把 <span style=\"color: rgb(79, 200, 176);\">補師 和 坦角 放第3、5位</span>，坦角帶 <span style=\"color: rgb(79, 200, 176);\">必殺嘲諷坦</span>，免麻痺 的嘲諷坦更佳</p><p>由於敵人有反擊機制，建議帶瞬補</p><p>推薦帶 <span style=\"color: rgb(79, 200, 176);\">3CD角 </span>去應對7CD機制</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、9、16",
+        "col2": "1、2、4 攻擊或防禦，補師攻擊，最後坦角防禦"
+      },
+      {
+        "col1": "",
+        "col2": "（防禦能獲得嘲諷；攻擊會對自身造成HP75%傷害 + 清除其他人的嘲諷效果，所以坦角最後防禦）<br>（坦角接受連擊後會被麻痺4回合）"
+      },
+      {
+        "col1": "T5、12、19",
+        "col2": "1、2、4 必殺（ 第1位 被連擊+下毒）"
+      },
+      {
+        "col1": "T7、14、21",
+        "col2": "3、5 必殺（ 遠古守護者先打坦角，再群攻）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
   }
 ]
