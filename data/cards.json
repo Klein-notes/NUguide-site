@@ -3349,9 +3349,9 @@
     ],
     "ultimateSkill": "<p>以自身基礎攻擊力 69% 使我方全體攻擊力增加（2回合）</p><p>使我方全體造成 持續傷害 量增加 34%（3回合）</p><p>並使我方全體定位 <span style=\"color: rgb(79, 200, 176);\">攻擊與妨礙</span> 的角色造成 持續傷害 增加 38%（3回合）</p><p><br></p><p>［冷卻時間：3回合］</p>",
     "image": "assets/img/cards/card_162.png",
-    "imageZoom": 1.43,
-    "imageOffsetX": 0.42574064816325435,
-    "imageOffsetY": 0.7930943410362872,
+    "imageZoom": 1.36,
+    "imageOffsetX": 0.4446471260831146,
+    "imageOffsetY": 0.7631148928632463,
     "sortOrder": 131
   }
 ]
