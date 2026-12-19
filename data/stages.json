@@ -2604,5 +2604,50 @@
     ],
     "rowBreak": false,
     "sortOrder": 3
+  },
+  {
+    "id": "stage_8_1_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "8 - 1",
+    "title": "忘卻遺跡 第 24 季 8 - 1",
+    "enemies": [
+      {
+        "name": "學生",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_8_1_2_0_學生.png",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.6025404724602729,
+        "imageOffsetY": 0.49539195627406024
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3jh3z8kpyq\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十四季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>這關要帶齊 <span style=\"color: rgb(79, 200, 176);\">五屬性（火水木光闇）</span>，否則開場會被全滅</p><p>把對面打到1%就算贏了薔薇囉</p><p><br></p><p>這關主要是其中兩個回合要造成5%傷害</p><p>回合結束時，會看到 <span style=\"color: rgb(79, 200, 176);\">某２個屬性</span> 角色身上多了「被麻痺機率減少300%」和「好像有ｘｘ的香氣」</p><p>👉 叫你猜原料的回合，<span style=\"color: rgb(226, 96, 79);\">讓 這２人 攻擊</span>，這就叫『猜對原料』了</p><p><br></p><p>本關推薦 <span style=\"color: rgb(79, 200, 176);\">普攻角／觸發角</span>，不太推薦必殺隊，毒隊的毒傷不會計算在5%裡所以也不推薦</p><p><span style=\"color: rgb(201, 164, 92);\">補師建議帶緩補</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T1",
+        "col2": "全必殺（靠必殺獲得護盾，對抗開場群攻）"
+      },
+      {
+        "col1": "T3、9、15",
+        "col2": "本回合要打5%以上血量<br>（ 原料線索+1，打不過 5% 會永久受到持續傷害+10%）"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "本回合要打5%以上血量<br>（ 原料線索+1，打不過 5% 會永久受到持續傷害+10%）"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">正確原料屬性的人攻擊，其他人防禦<br>（原料攻擊可以令敵人造成傷害減少30%）</span>"
+      },
+      {
+        "col1": "T7、13、19",
+        "col2": "打破學生的護盾"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 8.1
   }
 ]
