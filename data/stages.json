@@ -2335,7 +2335,7 @@
     "guide": "<p>[官方Tips]</p><ul><li>超過17回即失敗</li><li>無法嘲諷</li><li>4、5號位，須帶CD３成員</li><li>推薦 持續傷害、普攻 隊伍</li><li>治癒放３號位</li></ul><p><br></p><p>★ 攻擊力夠，可以無視機制，直接打兩個人偶即可。（還沒打完前</p>",
     "recommendedTags": [],
     "hidden": false,
-    "archived": false,
+    "archived": true,
     "roundTable": [],
     "rowBreak": true,
     "sortOrder": 1
@@ -2377,7 +2377,7 @@
     "guide": "<p>[官方Tips]</p><ul><li>３號位帶 全體攻擊 或 指定兩人偶佔位攻擊</li><li>推薦 增加我方傷害 角色 降低負面狀態影響</li><li>推薦 攻擊型輔助</li></ul>",
     "recommendedTags": [],
     "hidden": false,
-    "archived": false,
+    "archived": true,
     "roundTable": [
       {
         "col1": "T3、10、17",
@@ -2414,7 +2414,7 @@
     "guide": "<p>賈斯帕《啟動》前不會受到任何 攻擊 傷害（ 持續傷害可 ）</p><hr class=\"ql-divider\"><p>推薦 持續傷害 / 普攻 / 觸發 隊伍</p><p>治療放３或４號位</p><p><br></p><p>★ 毒隊有練很輕鬆 👍</p>",
     "recommendedTags": [],
     "hidden": false,
-    "archived": false,
+    "archived": true,
     "roundTable": [
       {
         "col1": "T1、7、13",
