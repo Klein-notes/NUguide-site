@@ -485,5 +485,21 @@
         ]
       }
     ]
+  },
+  {
+    "stageId": "stage__02_6",
+    "teams": [
+      {
+        "name": "全SR",
+        "note": "https://youtu.be/NmylEvKugFA",
+        "members": [
+          "card_129",
+          "card_126",
+          "card_125",
+          "card_127",
+          "card_134"
+        ]
+      }
+    ]
   }
 ]
