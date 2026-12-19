@@ -923,5 +923,86 @@
         "col2": "<span style=\"color: rgb(201, 164, 92);\">照著打會慢慢毒死</span>"
       }
     ]
+  },
+  "stage__01_6": {
+    "members": [
+      "card_070",
+      "card_113",
+      "card_156",
+      "card_095",
+      "card_111"
+    ],
+    "roundTable": [
+      {
+        "col1": "",
+        "col2": "看指示行動即可，暴力通過。"
+      }
+    ]
+  },
+  "stage__02_6": {
+    "members": [
+      "card_070",
+      "card_113",
+      "card_156",
+      "card_095",
+      "card_111"
+    ],
+    "roundTable": [
+      {
+        "col1": "Waves 1",
+        "col2": "隨便打"
+      },
+      {
+        "col1": "Waves 2",
+        "col2": "<br>"
+      },
+      {
+        "col1": "↳ T1",
+        "col2": "全防"
+      },
+      {
+        "col1": "↳ T2",
+        "col2": "照順序幹掉 <span style=\"color: rgb(79, 200, 176);\">木</span> &gt; <span style=\"color: rgb(226, 96, 79);\">火</span> &gt; <span style=\"color: rgb(201, 164, 92);\">光</span>（木咬人也很痛）"
+      },
+      {
+        "col1": "Waves 3",
+        "col2": "同 Waves 2"
+      }
+    ]
+  },
+  "stage__03_6": {
+    "members": [
+      "card_070",
+      "card_113",
+      "card_038",
+      "card_095",
+      "card_111"
+    ],
+    "roundTable": [
+      {
+        "col1": "",
+        "col2": "（用 歛 是因為 免疫麻痺）<br><span style=\"color: rgb(201, 164, 92);\">除了以下回合外，治療 最後行動，因為敵人會反擊。</span>"
+      },
+      {
+        "col1": "T2",
+        "col2": "&nbsp;1 &gt; 4 &gt; 2 &gt; 5 攻擊，最後坦角防禦（這樣只打守護）"
+      },
+      {
+        "col1": "T5",
+        "col2": "1、2、4 必殺"
+      },
+      {
+        "col1": "T7",
+        "col2": "3、5 必殺"
+      },
+      {
+        "col1": "T8",
+        "col2": "2、4 必殺"
+      },
+      {
+        "col1": "T9",
+        "col2": "隨意，結束。"
+      }
+    ]
   }
 }
