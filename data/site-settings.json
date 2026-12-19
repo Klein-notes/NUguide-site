@@ -592,7 +592,7 @@
       "bgGradientEnabled": true,
       "bgGradientAngle": 17,
       "bgGradientColors": [
-        "#565348",
+        "#528465",
         "#684a18"
       ],
       "bgGradientPositions": [
@@ -611,8 +611,8 @@
         50,
         100
       ],
-      "numberColor": "#e2d5bb",
-      "numberColorDisabled": "#866e3c",
+      "numberColor": "#bcfbc8",
+      "numberColorDisabled": "#75643e",
       "buttonStyle": {
         "fontFamily": "display",
         "fontSize": 15,
@@ -622,18 +622,18 @@
         "gradientEnabled": true,
         "gradientAngle": 17,
         "gradientColors": [
-          "#37332e",
-          "#3f2f1c"
+          "#2e4737",
+          "#55422b"
         ],
         "bgColor": "#211f30",
-        "borderColor": "#c9a45c",
+        "borderColor": "#5ddf9c",
         "borderOpacity": 62,
         "borderWidth": 1,
         "textColor": "#d9b76d",
         "dividerWidth": 1,
         "dividerGradientEnabled": true,
         "dividerColors": [
-          "#c9a45c",
+          "#57c180",
           "#94703d"
         ]
       }
