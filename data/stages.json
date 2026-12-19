@@ -2649,5 +2649,42 @@
     ],
     "rowBreak": true,
     "sortOrder": 8.1
+  },
+  {
+    "id": "stage_8_2_4",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "8 - 2",
+    "title": "忘卻遺跡 第 24 季 8 - 2",
+    "enemies": [
+      {
+        "name": "貴族家長",
+        "note": "會反擊",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_2_4_0_貴族家長.png",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5629157966063417,
+        "imageOffsetY": 0.5174073611988741
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3jh3z8kpyq\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十四季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR可以過，是今季最簡單直觀的關卡</p><p><br></p><p>敵方家長狀態：</p><p>．受到超過10%HP的傷害時會減少其50%傷害（不適合強必殺、大炮角）</p><p>．以25%攻擊力群攻反擊</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">首推毒隊</span>（無視傷害限制的機制），次推觸發隊或普攻隊</p><p>用必殺隊也可以過但容易被降低輸出</p><p>如果護盾回合容易被敵人打爆，可以帶觸發/必殺增益角加大護盾量</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T3、9、15",
+        "col2": "輔助/攻擊手攻擊直至全員紅血，不需要補血。<br><span style=\"color: rgb(79, 200, 176);\">通常兩人攻擊，其他人防禦就可以了</span><br>＝＝＝＝<br>我方攻擊會清除全體緩補狀態+全體吃傷害<br><span style=\"color: rgb(79, 200, 176);\">回合結束時我方全體必須血量35%以下</span>"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "（本回合我方全體獲得99%減傷，可以盡情攻擊）"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "全員防禦（防禦可觸發獲得護盾）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 8.2
   }
 ]
