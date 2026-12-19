@@ -3332,5 +3332,25 @@
     "imageOffsetX": 0.4849955301957314,
     "imageOffsetY": 0.5321417629551821,
     "sortOrder": 130
+  },
+  {
+    "id": "card_162",
+    "name": "凜冬瑰禮",
+    "characterId": "char_09",
+    "rarityId": "ssr",
+    "classId": "buf",
+    "elementId": "water",
+    "cd": 3,
+    "tags": [
+      "team_dot_dmg_up",
+      "atk_buff_self",
+      "immune_sleep"
+    ],
+    "ultimateSkill": "<p>以自身基礎攻擊力 69% 使我方全體攻擊力增加（2回合）</p><p>使我方全體造成 持續傷害 量增加 34%（3回合）</p><p>並使我方全體定位 <span style=\"color: rgb(79, 200, 176);\">攻擊與妨礙</span> 的角色造成 持續傷害 增加 38%（3回合）</p><p><br></p><p>［冷卻時間：3回合］</p>",
+    "image": "assets/img/cards/card_162.png",
+    "imageZoom": 1.43,
+    "imageOffsetX": 0.42574064816325435,
+    "imageOffsetY": 0.7930943410362872,
+    "sortOrder": 131
   }
 ]
