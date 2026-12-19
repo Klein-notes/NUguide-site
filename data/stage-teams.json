@@ -517,5 +517,21 @@
         ]
       }
     ]
+  },
+  {
+    "stageId": "stage_8_1_2",
+    "teams": [
+      {
+        "name": "槍啖+劍副+醫崑+SR",
+        "note": "https://youtu.be/w-rdnjT4GcQ",
+        "members": [
+          "card_129",
+          "card_049",
+          "card_085",
+          "card_075",
+          "card_127"
+        ]
+      }
+    ]
   }
 ]
