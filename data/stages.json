@@ -2493,22 +2493,22 @@
         "imageOffsetY": 0.6538042436566271
       },
       {
-        "name": "星界怪物",
+        "name": "星界怪物光",
         "note": "",
         "elementId": "light",
-        "image": "assets/img/enemies/stage__02_6_1_星界怪物.png",
-        "imageZoom": 1.18,
-        "imageOffsetX": 0.5,
-        "imageOffsetY": 0.5
+        "image": "assets/img/enemies/stage__02_6_1_星界怪物光.png",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.4838959937002144,
+        "imageOffsetY": 0.5325948673369723
       },
       {
-        "name": "星界怪物",
+        "name": "星界怪物木",
         "note": "",
         "elementId": "wood",
-        "image": "assets/img/enemies/stage__02_6_2_星界怪物.png",
-        "imageZoom": 1.19,
-        "imageOffsetX": 0.5319945649561594,
-        "imageOffsetY": 0.5300402407879596
+        "image": "assets/img/enemies/stage__02_6_2_星界怪物木.png",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.5438340504964193,
+        "imageOffsetY": 0.5264405447339255
       }
     ],
     "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hzk197i0t\" rel=\"noopener noreferrer\" target=\"_blank\">隕石風暴高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>這關要打 3 Waves 的小怪，每 Wave 有 3隻小怪</p><p>要帶隻<span style=\"color: rgb(79, 200, 176);\">坦角</span>，開場自動觸發「全體受到傷害減少20%」</p><p>帶 <span style=\"color: rgb(79, 200, 176);\">輔 補 攻 攻 坦</span>，<span style=\"color: rgb(201, 164, 92);\">能攻擊的輔助更佳</span></p><p>建議 <span style=\"color: rgb(201, 164, 92);\">坦角 和 補師 放2、4位</span></p><p>強度足夠也可以不帶坦快速輾過去</p><p><br></p><p>每Wave都建議：</p><p>．<span style=\"color: rgb(226, 96, 79);\">先打 火怪</span>（每2回合全體加攻），<span style=\"color: rgb(79, 200, 176);\">再打 木怪</span>（每2回合全體加攻），最後打中間那隻（沒什麼特殊）</p><p>．輸出 <span style=\"color: rgb(201, 164, 92);\">弱的先攻</span>，輸出 強的後攻</p>",
