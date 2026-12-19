@@ -549,5 +549,32 @@
         ]
       }
     ]
+  },
+  {
+    "stageId": "stage_8_3_3",
+    "teams": [
+      {
+        "name": "學奧+白八+雨崑+SR",
+        "note": "https://youtu.be/OwxSIXrrZUk",
+        "members": [
+          "card_130",
+          "card_036",
+          "card_129",
+          "card_010",
+          "card_037"
+        ]
+      },
+      {
+        "name": "速攻",
+        "note": "https://youtube.com/shorts/KXHmD5yllTU",
+        "members": [
+          "card_109",
+          "card_064",
+          "card_040",
+          "card_015",
+          "card_108"
+        ]
+      }
+    ]
   }
 ]
