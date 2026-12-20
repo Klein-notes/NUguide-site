@@ -1,4 +1,91 @@
 {
+  "stage_SP_3": {
+    "members": [
+      "card_137",
+      "card_073",
+      "card_072",
+      "card_004",
+      "card_037"
+    ],
+    "roundTable": [
+      {
+        "col1": "T1",
+        "col2": "自動"
+      },
+      {
+        "col1": "T2",
+        "col2": "全普攻 2 &gt; 3 &gt; 1、4、5"
+      },
+      {
+        "col1": "T3",
+        "col2": "HP最高的坦&nbsp; <span style=\"color: rgb(226, 96, 79);\">天天</span> 攻擊（攻擊能減傷）<span style=\"color: rgb(201, 164, 92);\">天天的HP進戰鬥後會變多</span><br>"
+      },
+      {
+        "col1": "T4",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">天天</span> 先攻擊，<span style=\"color: rgb(79, 200, 176);\">玖夜</span> 嘲諷，其他人攻擊"
+      },
+      {
+        "col1": "T5",
+        "col2": "四人防禦，<span style=\"color: rgb(226, 96, 79);\">天天</span> 嘲諷"
+      },
+      {
+        "col1": "T6",
+        "col2": "全普攻"
+      },
+      {
+        "col1": "T7",
+        "col2": "有必殺必殺"
+      },
+      {
+        "col1": "T8",
+        "col2": "全普攻 2 &gt; 3 &gt; 1、4、5"
+      },
+      {
+        "col1": "T9",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">天天</span> 攻擊（攻擊能減傷）"
+      },
+      {
+        "col1": "T10",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">天天</span> 先攻擊，<span style=\"color: rgb(79, 200, 176);\">玖夜</span> 嘲諷，其他人攻擊"
+      },
+      {
+        "col1": "T11",
+        "col2": "四人防禦，<span style=\"color: rgb(226, 96, 79);\">天天</span> 嘲諷"
+      },
+      {
+        "col1": "T12",
+        "col2": "全普攻"
+      },
+      {
+        "col1": "T13",
+        "col2": "有必殺必殺"
+      },
+      {
+        "col1": "T14",
+        "col2": "全普攻 2 &gt; 3 &gt; 1、4、5"
+      },
+      {
+        "col1": "T15",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">天天</span> 攻擊（攻擊能減傷）"
+      },
+      {
+        "col1": "T16",
+        "col2": "天天 先攻擊，玖夜 嘲諷，其他人攻擊"
+      },
+      {
+        "col1": "T17",
+        "col2": "四人防禦，<span style=\"color: rgb(226, 96, 79);\">天天</span> 嘲諷"
+      },
+      {
+        "col1": "T18",
+        "col2": "全普攻"
+      },
+      {
+        "col1": "T19",
+        "col2": "有必殺必殺，結束。"
+      }
+    ]
+  },
   "stage_8_1_2": {
     "members": [
       "card_087",
