@@ -640,15 +640,15 @@
     },
     "永恆凝願 高難": {
       "bgColor": "#2c220c",
-      "bgOpacity": 54,
-      "borderColor": "#95815b",
+      "bgOpacity": 66,
+      "borderColor": "#33ddff",
       "borderOpacity": 100,
       "borderWidth": 1,
       "bgGradientEnabled": true,
-      "bgGradientAngle": 17,
+      "bgGradientAngle": 23,
       "bgGradientColors": [
-        "#565348",
-        "#684a18"
+        "#106fd5",
+        "#5cf4ff"
       ],
       "bgGradientPositions": [
         0,
@@ -666,8 +666,8 @@
         50,
         100
       ],
-      "numberColor": "#e2d5bb",
-      "numberColorDisabled": "#866e3c",
+      "numberColor": "#66fffc",
+      "numberColorDisabled": "#47aee1",
       "buttonStyle": {
         "fontFamily": "display",
         "fontSize": 15,
@@ -677,19 +677,19 @@
         "gradientEnabled": true,
         "gradientAngle": 17,
         "gradientColors": [
-          "#37332e",
-          "#3f2f1c"
+          "#1b5798",
+          "#30a3bb"
         ],
         "bgColor": "#211f30",
-        "borderColor": "#c9a45c",
-        "borderOpacity": 62,
+        "borderColor": "#56ffeb",
+        "borderOpacity": 68,
         "borderWidth": 1,
-        "textColor": "#d9b76d",
+        "textColor": "#57ffeb",
         "dividerWidth": 1,
         "dividerGradientEnabled": true,
         "dividerColors": [
-          "#c9a45c",
-          "#94703d"
+          "#56ffeb",
+          "#3890a9"
         ]
       }
     }
