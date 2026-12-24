@@ -44,7 +44,9 @@
 
 * , *::before, *::after { box-sizing: border-box; }
 
-html { color-scheme: dark; }
+/* 預留捲軸位置 (2026-12-25)：開視窗時頁面會鎖住捲動、捲軸消失，原本整個畫面會往右
+   跳；先把捲軸的位置留著，開關視窗都不會動。手機的捲軸不佔寬度，不受影響。 */
+html { color-scheme: dark; scrollbar-gutter: stable; }
 
 body {
   margin: 0;
@@ -90,6 +92,11 @@ img { max-width: 100%; display: block; }
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-track { background: var(--bg); }
 ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
+/* 整頁的捲軸改超細 (2026-12-25)，配合上面 html 的 scrollbar-gutter 預留位置：
+   開視窗時畫面不跳、短頁面右邊空位也只剩 4px。頁面裡其他捲軸不變。 */
+body::-webkit-scrollbar { width: 4px; }
+body::-webkit-scrollbar-thumb { border-radius: 2px; }
+@supports not selector(::-webkit-scrollbar) { html { scrollbar-width: thin; } }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
