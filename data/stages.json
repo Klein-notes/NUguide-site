@@ -1450,7 +1450,7 @@
         "name": "伊得",
         "note": "",
         "elementId": "wood",
-        "image": "assets/img/enemies/stage_SP_4_3_0_伊得.png",
+        "image": "assets/img/enemies/stage_SP_4_3_0_伊得.webp",
         "imageZoom": 1.13,
         "imageOffsetX": 0.5452432876978166,
         "imageOffsetY": 0.5449596307216548
@@ -2299,7 +2299,7 @@
         "name": "窮追不捨人偶",
         "note": "",
         "elementId": "light",
-        "image": "assets/img/enemies/stage__01_5_0_窮追不捨人偶.png",
+        "image": "assets/img/enemies/stage__01_5_0_窮追不捨人偶.webp",
         "imageZoom": 1.12,
         "imageOffsetX": 0.4643516687359417,
         "imageOffsetY": 0.5006145901150174
@@ -2308,7 +2308,7 @@
         "name": "緊追在後人偶",
         "note": "",
         "elementId": "dark",
-        "image": "assets/img/enemies/stage__01_5_1_緊追在後人偶.png",
+        "image": "assets/img/enemies/stage__01_5_1_緊追在後人偶.webp",
         "imageZoom": 1.21,
         "imageOffsetX": 0.6205518049894324,
         "imageOffsetY": 0.5841876585787125
@@ -2317,7 +2317,7 @@
         "name": "啖天",
         "note": "不會受到持續傷害",
         "elementId": "dark",
-        "image": "assets/img/enemies/stage__01_5_2_啖天.png",
+        "image": "assets/img/enemies/stage__01_5_2_啖天.webp",
         "imageZoom": 1.14,
         "imageOffsetX": 0.5945568084716797,
         "imageOffsetY": 0.5499985655308417
@@ -2326,7 +2326,7 @@
         "name": "艾德蒙特",
         "note": "不會受到持續傷害",
         "elementId": "light",
-        "image": "assets/img/enemies/stage__01_5_3_艾德蒙特.png",
+        "image": "assets/img/enemies/stage__01_5_3_艾德蒙特.webp",
         "imageZoom": 1.15,
         "imageOffsetX": 0.6452446932816387,
         "imageOffsetY": 0.5974104139539931
@@ -2350,7 +2350,7 @@
         "name": "實驗人偶",
         "note": "無視屬性相剋",
         "elementId": "water",
-        "image": "assets/img/enemies/stage__02_5_0_實驗人偶.png",
+        "image": "assets/img/enemies/stage__02_5_0_實驗人偶.webp",
         "imageZoom": 1.19,
         "imageOffsetX": 0.6246100051847895,
         "imageOffsetY": 0.5153809262995135
@@ -2359,7 +2359,7 @@
         "name": "緊追在後人偶",
         "note": "不會受到傷害",
         "elementId": "wood",
-        "image": "assets/img/enemies/stage__02_5_1_緊追在後人偶.png",
+        "image": "assets/img/enemies/stage__02_5_1_緊追在後人偶.webp",
         "imageZoom": 1.17,
         "imageOffsetX": 0.5498152609813581,
         "imageOffsetY": 0.4339953902500128
@@ -2368,7 +2368,7 @@
         "name": "實驗人偶",
         "note": "無視屬性相剋",
         "elementId": "wood",
-        "image": "assets/img/enemies/stage__02_5_2_實驗人偶.png",
+        "image": "assets/img/enemies/stage__02_5_2_實驗人偶.webp",
         "imageZoom": 1.15,
         "imageOffsetX": 0.534510294596354,
         "imageOffsetY": 0.45275228510393145
@@ -2405,7 +2405,7 @@
         "name": "賈斯帕",
         "note": "",
         "elementId": "water",
-        "image": "assets/img/enemies/stage__03_5_0_賈斯帕.png",
+        "image": "assets/img/enemies/stage__03_5_0_賈斯帕.webp",
         "imageZoom": 1.15,
         "imageOffsetX": 0.5918039217200085,
         "imageOffsetY": 0.5004916720920138
@@ -2454,7 +2454,7 @@
         "name": "奧利文",
         "note": "無視屬性相剋",
         "elementId": "wood",
-        "image": "assets/img/enemies/stage__01_6_0_奧利文.png",
+        "image": "assets/img/enemies/stage__01_6_0_奧利文.webp",
         "imageZoom": 1.17,
         "imageOffsetX": 0.48488418774178066,
         "imageOffsetY": 0.48302833706724874
@@ -2463,7 +2463,7 @@
         "name": "八雲",
         "note": "無視屬性相剋",
         "elementId": "light",
-        "image": "assets/img/enemies/stage__01_6_1_八雲.png",
+        "image": "assets/img/enemies/stage__01_6_1_八雲.webp",
         "imageZoom": 1.17,
         "imageOffsetX": 0.5180599736232383,
         "imageOffsetY": 0.4211172381798903
@@ -2487,7 +2487,7 @@
         "name": "星界怪物",
         "note": "",
         "elementId": "fire",
-        "image": "assets/img/enemies/stage__02_6_0_星界怪物.png",
+        "image": "assets/img/enemies/stage__02_6_0_星界怪物.webp",
         "imageZoom": 1.19,
         "imageOffsetX": 0.5726837048427664,
         "imageOffsetY": 0.6538042436566271
@@ -2496,7 +2496,7 @@
         "name": "星界怪物光",
         "note": "",
         "elementId": "light",
-        "image": "assets/img/enemies/stage__02_6_1_星界怪物光.png",
+        "image": "assets/img/enemies/stage__02_6_1_星界怪物光.webp",
         "imageZoom": 1.17,
         "imageOffsetX": 0.4838959937002144,
         "imageOffsetY": 0.5325948673369723
@@ -2505,7 +2505,7 @@
         "name": "星界怪物木",
         "note": "",
         "elementId": "wood",
-        "image": "assets/img/enemies/stage__02_6_2_星界怪物木.png",
+        "image": "assets/img/enemies/stage__02_6_2_星界怪物木.webp",
         "imageZoom": 1.2,
         "imageOffsetX": 0.5438340504964193,
         "imageOffsetY": 0.5264405447339255
@@ -2574,7 +2574,7 @@
         "name": "遠古守衛者",
         "note": "",
         "elementId": "light",
-        "image": "assets/img/enemies/stage__03_6_0_遠古守衛者.png",
+        "image": "assets/img/enemies/stage__03_6_0_遠古守衛者.webp",
         "imageZoom": 1.16,
         "imageOffsetX": 0.4105294545491536,
         "imageOffsetY": 0.5496885216093633
@@ -2615,7 +2615,7 @@
         "name": "學生",
         "note": "",
         "elementId": "water",
-        "image": "assets/img/enemies/stage_8_1_2_0_學生.png",
+        "image": "assets/img/enemies/stage_8_1_2_0_學生.webp",
         "imageZoom": 1.2,
         "imageOffsetX": 0.6025404724602729,
         "imageOffsetY": 0.49539195627406024
@@ -2660,7 +2660,7 @@
         "name": "貴族家長",
         "note": "會反擊",
         "elementId": "fire",
-        "image": "assets/img/enemies/stage_8_2_4_0_貴族家長.png",
+        "image": "assets/img/enemies/stage_8_2_4_0_貴族家長.webp",
         "imageZoom": 1.17,
         "imageOffsetX": 0.5629157966063417,
         "imageOffsetY": 0.5174073611988741
@@ -2697,7 +2697,7 @@
         "name": "青年執事",
         "note": "反擊傷害",
         "elementId": "light",
-        "image": "assets/img/enemies/stage_8_3_3_0_青年執事.png",
+        "image": "assets/img/enemies/stage_8_3_3_0_青年執事.webp",
         "imageZoom": 1.17,
         "imageOffsetX": 0.5885586856740583,
         "imageOffsetY": 0.4856164512551168
@@ -2734,7 +2734,7 @@
         "name": "八雲",
         "note": "",
         "elementId": "light",
-        "image": "assets/img/enemies/stage__01_7_0_八雲.png",
+        "image": "assets/img/enemies/stage__01_7_0_八雲.webp",
         "imageZoom": 1.13,
         "imageOffsetX": 0.5641171371591703,
         "imageOffsetY": 0.5224798153608273
@@ -2743,7 +2743,7 @@
         "name": "玖夜",
         "note": "",
         "elementId": "dark",
-        "image": "assets/img/enemies/stage__01_7_1_玖夜.png",
+        "image": "assets/img/enemies/stage__01_7_1_玖夜.webp",
         "imageZoom": 1.11,
         "imageOffsetX": 0.5242551416742119,
         "imageOffsetY": 0.5003352309718276
@@ -2752,7 +2752,7 @@
         "name": "可爾",
         "note": "",
         "elementId": "water",
-        "image": "assets/img/enemies/stage__01_7_2_可爾.png",
+        "image": "assets/img/enemies/stage__01_7_2_可爾.webp",
         "imageZoom": 1.1,
         "imageOffsetX": 0.5411833692717072,
         "imageOffsetY": 0.41380691528320324
@@ -2793,7 +2793,7 @@
         "name": "冰雕男孩",
         "note": "無視屬性相剋",
         "elementId": "water",
-        "image": "assets/img/enemies/stage__02_7_0_冰雕男孩.png",
+        "image": "assets/img/enemies/stage__02_7_0_冰雕男孩.webp",
         "imageZoom": 1.13,
         "imageOffsetX": 0.5,
         "imageOffsetY": 0.5
@@ -2834,7 +2834,7 @@
         "name": "白露",
         "note": "無視屬性相剋",
         "elementId": "water",
-        "image": "assets/img/enemies/stage__03_7_0_白露.png",
+        "image": "assets/img/enemies/stage__03_7_0_白露.webp",
         "imageZoom": 1.13,
         "imageOffsetX": 0.6252401442754838,
         "imageOffsetY": 0.39721888587588344

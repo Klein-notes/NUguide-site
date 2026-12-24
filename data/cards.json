@@ -3307,7 +3307,7 @@
       "immune_silence"
     ],
     "ultimateSkill": "<p>使我方全體觸發技傷害增加 68%（ 3回合）</p><p>使我方全體攻擊力增加 17%（ 3回合）</p><p>再以攻擊力 80% 進行持續治療（ 3回合）</p><p>使自身獲得《雪融之時》</p><p>若自身已擁有《雪融之時》時，則必殺時再使自身獲得《暖陽照耀》。</p><p><br></p><p>［冷卻時間：3 回合］</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">《雪融之時》：</span></p><p>獲得後，下次 <span style=\"color: rgb(79, 200, 176);\">防禦</span> 時，觸發「以自身最大HP 15% 使我方全體獲得 <span style=\"color: rgb(79, 200, 176);\">護盾</span>，並移除自身的《雪融之時》」【不可疊加】</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">《暖陽照耀》：</span></p><p>獲得後，下次 <span style=\"color: rgb(79, 200, 176);\">被攻擊</span> 時，觸發「以自身最大HP 17% 對我方全體進行 <span style=\"color: rgb(79, 200, 176);\">治療</span>，並移除自身的《暖陽照耀》」【不可疊加】</p>",
-    "image": "assets/img/cards/card_160.png",
+    "image": "assets/img/cards/card_160.webp",
     "imageZoom": 1.42,
     "imageOffsetX": 0.5169433646682037,
     "imageOffsetY": 0.2906349068320622,
@@ -3328,7 +3328,7 @@
       "immune_silence"
     ],
     "ultimateSkill": "<p>使敵方全體受到傷害增加 25%（4回合）</p><p>以攻擊力 100% 對目標造成傷害</p><p>再以攻擊力 346% 對目標造成持續傷害（1回合）</p><p>再使我方全體定位 <span style=\"color: rgb(79, 200, 176);\">攻擊與妨礙</span> 的角色獲得「攻擊時，觸發『以攻擊力 51% 對目標造成持續傷害（ 2回合）』（1回合）」</p><p><br></p><p>［冷卻時間：3 回合］</p>",
-    "image": "assets/img/cards/card_161.png",
+    "image": "assets/img/cards/card_161.webp",
     "imageZoom": 1.56,
     "imageOffsetX": 0.4849955301957314,
     "imageOffsetY": 0.5321417629551821,
@@ -3348,7 +3348,7 @@
       "immune_sleep"
     ],
     "ultimateSkill": "<p>以自身基礎攻擊力 69% 使我方全體攻擊力增加（2回合）</p><p>使我方全體造成 持續傷害 量增加 34%（3回合）</p><p>並使我方全體定位 <span style=\"color: rgb(79, 200, 176);\">攻擊與妨礙</span> 的角色造成 持續傷害 增加 38%（3回合）</p><p><br></p><p>［冷卻時間：3 回合］</p>",
-    "image": "assets/img/cards/card_162.png",
+    "image": "assets/img/cards/card_162.webp",
     "imageZoom": 1.36,
     "imageOffsetX": 0.4446471260831146,
     "imageOffsetY": 0.7631148928632463,
