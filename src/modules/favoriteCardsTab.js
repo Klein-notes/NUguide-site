@@ -23,7 +23,7 @@ const TEAMS_PARTS = ['overview-filter', 'overview-root'];
  * 選取視窗。確定＝回傳選好的 id（照卡片原本順序）；取消＝null。
  * 持有卡片 (2026-12-25) 共用同一個視窗：max 傳 null＝沒有上限，標題另外給。
  */
-function openFavoriteCardPicker(cards, cardMaps, initialIds, { title, max = MAX_FAVORITE_CARDS } = {}) {
+function openFavoriteCardPicker(cards, cardMaps, initialIds, { title, max = MAX_FAVORITE_CARDS, pinSelected = true } = {}) {
   return new Promise(async (resolve) => {
     const selected = new Set(initialIds);
     const body = document.createElement('div');
@@ -99,6 +99,12 @@ function openFavoriteCardPicker(cards, cardMaps, initialIds, { title, max = MAX_
       else if (max && selected.size >= max) return; // 滿了，點不下去
       else selected.add(card.id);
       updateCount();
+      // 持有卡片 (2026-12-25 站主)：跟後台一樣原地變暗，不移到最上面
+      if (!pinSelected) {
+        const btn = gridHost.querySelector(`.card-btn[data-card-id="${CSS.escape(card.id)}"]`);
+        if (btn) markSelected(btn, selected.has(card.id));
+        return;
+      }
       const scroller = box.querySelector('.modal-body');
       const top = scroller.scrollTop;
       renderGrid(lastList);
@@ -113,6 +119,14 @@ function openFavoriteCardPicker(cards, cardMaps, initialIds, { title, max = MAX_
     };
     function renderGrid(list) {
       lastList = list;
+      if (!pinSelected) {
+        favHost.hidden = true;
+        renderCardGrid(gridHost, list, cardMaps, gridOpts);
+        gridHost.querySelectorAll('.card-btn[data-card-id]').forEach((btn) => {
+          markSelected(btn, selected.has(btn.dataset.cardId));
+        });
+        return;
+      }
       const picked = list.filter((c) => selected.has(c.id));
       const rest = list.filter((c) => !selected.has(c.id));
       favHost.innerHTML = '';
@@ -147,11 +161,11 @@ function openFavoriteCardPicker(cards, cardMaps, initialIds, { title, max = MAX_
 const LISTS = {
   favorites: {
     get: getFavoriteCards, set: setFavoriteCards, max: MAX_FAVORITE_CARDS,
-    empty: '目前沒有常用卡片', saved: '常用卡片已儲存', title: null,
+    empty: '目前沒有常用卡片', saved: '常用卡片已儲存', title: null, pin: true,
   },
   owned: {
     get: getOwnedCards, set: setOwnedCards, max: null,
-    empty: '目前沒有持有卡片', saved: '持有卡片已儲存', title: '選取持有卡片',
+    empty: '目前沒有持有卡片', saved: '持有卡片已儲存', title: '選取持有卡片', pin: false,
   },
 };
 
@@ -191,7 +205,7 @@ async function renderFavoriteTab(root, data, kind = 'favorites') {
   }
 
   pickBtn.addEventListener('click', async () => {
-    const result = await openFavoriteCardPicker(cards, cardMaps, ids, { title: cfg.title, max: cfg.max });
+    const result = await openFavoriteCardPicker(cards, cardMaps, ids, { title: cfg.title, max: cfg.max, pinSelected: cfg.pin });
     if (!result) return;
     try {
       await cfg.set(result);
