@@ -2782,5 +2782,46 @@
     ],
     "rowBreak": false,
     "sortOrder": 1
+  },
+  {
+    "id": "stage__02_7",
+    "chapter": "永恆凝願 高難",
+    "order": "酷寒-02",
+    "title": "永恆凝願 高難 酷寒-02",
+    "enemies": [
+      {
+        "name": "冰雕男孩",
+        "note": "無視屬性相剋",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__02_7_0_冰雕男孩.png",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.5,
+        "imageOffsetY": 0.5
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jjtzsz9ax\" rel=\"noopener noreferrer\" target=\"_blank\">永恆凝願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>要帶 <span style=\"color: rgb(79, 200, 176);\">坦</span>，補師建議放第1位</p><p>再另外帶隻 3CD 角色放在 第5位（T4要開大）</p><p><br></p><p>敵人狀態：</p><p>．屬性相剋無效</p><p>．每過一回合，使敵方全體受到回復量減少3%（最多50層）</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、9",
+        "col2": "補師開大，令敵方降攻 100%（敵方群攻）"
+      },
+      {
+        "col1": "T4、11",
+        "col2": "１普攻，２、３、４防禦，５必殺（沒按指示行動會永久降療30%）"
+      },
+      {
+        "col1": "T5、12",
+        "col2": "坦嘲諷"
+      },
+      {
+        "col1": "T7、14",
+        "col2": "全防"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
   }
 ]
