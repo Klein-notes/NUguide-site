@@ -2723,5 +2723,64 @@
     ],
     "rowBreak": false,
     "sortOrder": 8.3
+  },
+  {
+    "id": "stage__01_7",
+    "chapter": "永恆凝願 高難",
+    "order": "酷寒-01",
+    "title": "永恆凝願 高難 酷寒-01",
+    "enemies": [
+      {
+        "name": "八雲",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__01_7_0_八雲.png",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.5641171371591703,
+        "imageOffsetY": 0.5224798153608273
+      },
+      {
+        "name": "玖夜",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__01_7_1_玖夜.png",
+        "imageZoom": 1.11,
+        "imageOffsetX": 0.5242551416742119,
+        "imageOffsetY": 0.5003352309718276
+      },
+      {
+        "name": "可爾",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__01_7_2_可爾.png",
+        "imageZoom": 1.1,
+        "imageOffsetX": 0.5411833692717072,
+        "imageOffsetY": 0.41380691528320324
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jjtzsz9ax\" rel=\"noopener noreferrer\" target=\"_blank\">永恆凝願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>敵方八雲狀態：</p><p>．每過一回合，使敵方全體受到治療量減少2.5%（最多50層）</p><p><br></p><p><span style=\"color: rgb(226, 96, 79);\">【八雲】</span></p><p>《 料理出爐 》➔ 普攻、防、普攻、防、普攻（避免被延長CD）</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">【玖夜】</span></p><p>《 百般無聊 》➔ 施放必殺３次</p><p>《 休憩一下 》➔ 全體防禦</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">【可爾】</span></p><p>《 整理時 》➔ 進行３次 <span style=\"color: rgb(79, 200, 176);\">有傷害的普攻</span></p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">官方Tips：治療放１、３、５，或帶持續治療。</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、8",
+        "col2": "1、3、5 攻擊，2、4 防禦"
+      },
+      {
+        "col1": "T4、10",
+        "col2": "找３人放必殺技<br>（開必殺獲得減傷25%，老玩家等級高就不用怕；放必殺後敵人有必殺減傷1回合，推薦分別對玖八可放必殺）<br>"
+      },
+      {
+        "col1": "T5、11",
+        "col2": "全防（老玩家也要防，否則被聖誕玖夜全滅）"
+      },
+      {
+        "col1": "T6、12",
+        "col2": "找３個攻擊手，對可爾造成&nbsp;<span style=\"color: rgb(79, 200, 176);\">普攻傷害</span>３次"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 1
   }
 ]
