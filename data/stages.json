@@ -2823,5 +2823,42 @@
     ],
     "rowBreak": false,
     "sortOrder": 2
+  },
+  {
+    "id": "stage__03_7",
+    "chapter": "永恆凝願 高難",
+    "order": "酷寒-03",
+    "title": "永恆凝願 高難 酷寒-03",
+    "enemies": [
+      {
+        "name": "白露",
+        "note": "無視屬性相剋",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__03_7_0_白露.png",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.6252401442754838,
+        "imageOffsetY": 0.39721888587588344
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jjtzsz9ax\" rel=\"noopener noreferrer\" target=\"_blank\">永恆凝願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>【 白露 】</p><p>．屬性相剋無效</p><p>．受到傷害減少 40%</p><p>．攻擊有 100% 吸血效果</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">累積《故事的一頁》</span><span style=\"color: rgb(226, 96, 79);\">達到２０層</span><span style=\"color: rgb(201, 164, 92);\"> + 白露１% 才能贏</span></p><p><span style=\"color: rgb(201, 164, 92);\">★必殺一次，白露獲得１層</span></p><p><br></p><p>我方全體狀態：</p><p>．普攻時，獲得1層《寒意》「攻擊力減少3%」，最多15層</p><p>．必殺時，獲得3層《寒意》「攻擊力減少3%」，最多15層</p><p><br></p><p>【特殊機制】</p><p><span style=\"color: rgb(79, 200, 176);\">伊得、八雲、玖夜 和 可爾 四人免疫CD倒數 和 免疫睡眠</span></p><p>為了儘快疊滿20層通關，建議帶3-4CD攻擊手，魔伊更佳</p><p><br></p><p>由於T5必須吃麻痺，<span style=\"color: rgb(79, 200, 176);\">推薦帶 免疫麻痺</span>（例如SR八雲）</p><p>如果沒有練麻痺角，建議帶伊得或妖族三人組的緩補來撐過麻痺回合，有海軍八也可以靠必殺帶來緩補</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">站主補充：我方ＨＰ需超過 6000 以上，T1開場會全體攻擊，木屬性HP不夠也會噴掉。</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T3、7、11",
+        "col2": "（我方CD歸零）<br>伊得和妖族三人組可以攻擊，其他人必須防禦（防禦可避免睡眠）"
+      },
+      {
+        "col1": "T4、8、12",
+        "col2": "能必殺的，可以趁現在必殺"
+      },
+      {
+        "col1": "T5、9、13",
+        "col2": "（我方全體CD重置+被麻痺）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
   }
 ]
