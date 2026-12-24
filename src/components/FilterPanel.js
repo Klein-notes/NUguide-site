@@ -25,6 +25,9 @@ function withFilterTagGroups(options) {
  * @param {(state: Object) => void} [opts.onDigest] - 數值對照的開關 (2026-12-08)：有傳才在
  *   「重設」左邊加「數值對照」按鈕（沒選任何技能 Tag 時不能按），上方文字也才改成
  *   「已選 N 項」／沒選不寫字。卡片資料庫、選擇卡片、編輯整隊傳；其他地方不傳＝跟以前一樣。
+ * @param {Object} [opts.ownedToggle] - 「只看持有」開關 (2026-12-25)：OwnedToggle.js 的控制器，
+ *   有傳才在標題列下面多一行開關（前台卡片資料庫、編輯整隊）
+ * @param {() => void} [opts.onReset] - 按「重設」（或手機「清空」）時，在重畫之前先呼叫
  * @returns {Promise<{ getState: () => Object, reset: () => void, schema: Array, cdRanges: Array }>}
  */
 export async function mountFilterPanel(container, onChange, opts = {}) {
@@ -174,6 +177,7 @@ export async function mountFilterPanel(container, onChange, opts = {}) {
     clearBtnEl.textContent = '重設';
     clearBtnEl.addEventListener('click', () => {
       state = createEmptyFilterState(schema);
+      if (opts.onReset) opts.onReset();
       renderAll();
       onChange(state);
     });
@@ -189,6 +193,12 @@ export async function mountFilterPanel(container, onChange, opts = {}) {
     }
     container.appendChild(header);
     updateHeader();
+    if (opts.ownedToggle) {
+      const ownedRow = document.createElement('div');
+      ownedRow.className = 'filter-owned-row';
+      ownedRow.appendChild(opts.ownedToggle.make());
+      container.appendChild(ownedRow);
+    }
 
     const body = document.createElement('div');
     body.className = 'fg-sidebar-body';
@@ -241,7 +251,7 @@ export async function mountFilterPanel(container, onChange, opts = {}) {
     getState: () => state,
     getActiveLabels,
     getActiveCount: () => countActiveFilters(state),
-    reset: () => { state = createEmptyFilterState(schema); renderAll(); onChange(state); },
+    reset: () => { state = createEmptyFilterState(schema); if (opts.onReset) opts.onReset(); renderAll(); onChange(state); },
     schema,
     cdRanges: sourcesCache.cd,
   };

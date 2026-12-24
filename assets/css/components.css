@@ -1862,3 +1862,31 @@ hr.ql-divider {
   .dg-line { font-size: 13.5px; }
   .dg-text { flex-basis: 100%; }
 }
+
+/* =========================================================
+   持有卡片 (2026-12-25)：「只看持有」開關（OwnedToggle.js），畫布「持有卡片③～⑧」
+   ========================================================= */
+.owned-tg {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 0; border: 0; background: none;
+  font-family: inherit; font-size: 13px; line-height: 20px; color: var(--text);
+  white-space: nowrap; cursor: pointer;
+}
+.owned-tg i { position: relative; flex-shrink: 0; width: 30px; height: 16px; border-radius: 999px; background: #322f47; transition: background 0.15s; }
+.owned-tg i::after { content: ''; position: absolute; left: 2px; top: 2px; width: 12px; height: 12px; border-radius: 50%; background: #a29cbf; transition: left 0.15s, background 0.15s; }
+.owned-tg.is-on i { background: var(--accent-teal); }
+.owned-tg.is-on i::after { left: 16px; background: #fff; }
+/* 電腦：篩選欄標題下一行 */
+.filter-owned-row { display: flex; align-items: center; height: 44px; padding: 0 16px; border-bottom: 1px solid var(--border-soft); }
+/* 數值對照：電腦在標題列 × 左邊，手機在標題下一行 */
+.modal-digest .dg-owned { margin-left: auto; margin-right: 14px; }
+.modal-digest .dg-owned-row { display: none; }
+.modal-digest .dg-empty { padding: 28px 0; text-align: center; font-size: 14px; color: var(--text-faint); }
+.modal-digest .dg-empty[hidden], .modal-digest .dg-row[hidden] { display: none; }
+@media (pointer: coarse) {
+  .fbar-owned { display: flex; align-items: center; height: 44px; margin-top: 8px; border-top: 1px solid var(--border-soft); }
+  .fbar--page .fbar-owned { margin: 8px -20px -8px; padding: 0 20px; }
+  .fbar-drop .filter-owned-row { display: none; }
+  .modal-digest .dg-owned { display: none; }
+  .modal-digest .dg-owned-row { display: flex; align-items: center; height: 40px; padding: 0 16px; border-bottom: 1px solid var(--border-soft); }
+}

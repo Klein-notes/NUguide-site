@@ -12,14 +12,18 @@ import { openModal } from '../components/Modal.js';
 import { mountFilterPanel } from '../components/FilterPanel.js';
 import { createFilterBar } from '../components/FilterBar.js';
 import { filterCards } from './cardFilter.js';
-import { getFavoriteCards, setFavoriteCards, MAX_FAVORITE_CARDS } from '../core/store.js';
+import { getFavoriteCards, setFavoriteCards, MAX_FAVORITE_CARDS, getOwnedCards, setOwnedCards } from '../core/store.js';
+import { showCardInfoModal } from '../components/CardInfoModal.js';
 import { showToast } from '../core/toast.js';
 
 const PICKER_FIELDS = ['rarityId', 'elementId', 'characterId'];
 const TEAMS_PARTS = ['overview-filter', 'overview-root'];
 
-/** 選取視窗。確定＝回傳選好的 id（照卡片原本順序）；取消＝null。 */
-function openFavoriteCardPicker(cards, cardMaps, initialIds) {
+/**
+ * 選取視窗。確定＝回傳選好的 id（照卡片原本順序）；取消＝null。
+ * 持有卡片 (2026-12-25) 共用同一個視窗：max 傳 null＝沒有上限，標題另外給。
+ */
+function openFavoriteCardPicker(cards, cardMaps, initialIds, { title, max = MAX_FAVORITE_CARDS } = {}) {
   return new Promise(async (resolve) => {
     const selected = new Set(initialIds);
     const body = document.createElement('div');
@@ -40,7 +44,7 @@ function openFavoriteCardPicker(cards, cardMaps, initialIds) {
 
     let settled = false;
     const { close, box } = openModal({
-      title: `選取卡片（最多 ${MAX_FAVORITE_CARDS} 張）`,
+      title: title || `選取卡片（最多 ${MAX_FAVORITE_CARDS} 張）`,
       body,
       wide: true,
       onClose: () => { if (!settled) resolve(null); },
@@ -67,7 +71,7 @@ function openFavoriteCardPicker(cards, cardMaps, initialIds) {
     head.insertBefore(actions, closeX);
 
     function updateCount() {
-      countEl.innerHTML = `已選 <b>${selected.size}</b> / ${MAX_FAVORITE_CARDS}`;
+      countEl.innerHTML = max ? `已選 <b>${selected.size}</b> / ${max}` : `已選 <b>${selected.size}</b>`;
     }
     updateCount();
     cancelBtn.addEventListener('click', () => { settled = true; close(); resolve(null); });
@@ -92,7 +96,7 @@ function openFavoriteCardPicker(cards, cardMaps, initialIds) {
     // 再點一次取消就回到原本的位置。一樣跟著篩選條件。
     function toggle(card) {
       if (selected.has(card.id)) selected.delete(card.id);
-      else if (selected.size >= MAX_FAVORITE_CARDS) return; // 滿了，點不下去
+      else if (max && selected.size >= max) return; // 滿了，點不下去
       else selected.add(card.id);
       updateCount();
       const scroller = box.querySelector('.modal-body');
@@ -139,17 +143,30 @@ function openFavoriteCardPicker(cards, cardMaps, initialIds) {
   });
 }
 
-async function renderFavoriteTab(root, data) {
-  const { cards, cardMaps } = data;
+// 常用卡片／持有卡片兩個頁籤的設定（持有卡片 2026-12-25：沒有張數上限）
+const LISTS = {
+  favorites: {
+    get: getFavoriteCards, set: setFavoriteCards, max: MAX_FAVORITE_CARDS,
+    empty: '目前沒有常用卡片', saved: '常用卡片已儲存', title: null,
+  },
+  owned: {
+    get: getOwnedCards, set: setOwnedCards, max: null,
+    empty: '目前沒有持有卡片', saved: '持有卡片已儲存', title: '選取持有卡片',
+  },
+};
+
+async function renderFavoriteTab(root, data, kind = 'favorites') {
+  const cfg = LISTS[kind];
+  const { cards, cardMaps, infoMaps } = data;
   const known = new Set(cards.map((c) => c.id));
-  const ids = (await getFavoriteCards()).filter((id) => known.has(id));
+  const ids = (await cfg.get()).filter((id) => known.has(id));
 
   root.innerHTML = '';
   const toolbar = document.createElement('div');
   toolbar.className = 'fc-toolbar';
   const hint = document.createElement('p');
   hint.className = 'fc-hint';
-  hint.textContent = `已選 ${ids.length} / ${MAX_FAVORITE_CARDS} 張`;
+  hint.textContent = cfg.max ? `已選 ${ids.length} / ${cfg.max} 張` : `已選 ${ids.length} 張`;
   // 按鈕在左上，張數緊接在按鈕右邊（電腦、手機一樣）
   const pickBtn = document.createElement('button');
   pickBtn.type = 'button';
@@ -166,26 +183,27 @@ async function renderFavoriteTab(root, data) {
   if (!list.length) {
     const empty = document.createElement('div');
     empty.className = 'fc-empty';
-    empty.textContent = '目前沒有常用卡片';
+    empty.textContent = cfg.empty;
     listHost.appendChild(empty);
   } else {
-    renderCardGrid(listHost, list, cardMaps, { compact: true });
+    // 點卡片＝打開「卡片資訊」(2026-12-25)
+    renderCardGrid(listHost, list, cardMaps, { compact: true, onCardClick: (card) => showCardInfoModal(card, infoMaps) });
   }
 
   pickBtn.addEventListener('click', async () => {
-    const result = await openFavoriteCardPicker(cards, cardMaps, ids);
+    const result = await openFavoriteCardPicker(cards, cardMaps, ids, { title: cfg.title, max: cfg.max });
     if (!result) return;
     try {
-      await setFavoriteCards(result);
-      showToast('常用卡片已儲存');
+      await cfg.set(result);
+      showToast(cfg.saved);
     } catch (err) {
       showToast(err.message || '儲存失敗', { type: 'error' });
     }
-    renderFavoriteTab(root, data);
+    renderFavoriteTab(root, data, kind);
   });
 }
 
-/** 「我的隊伍｜常用卡片」頁籤。網址加 #favorites 會直接打開常用卡片。 */
+/** 「我的隊伍｜常用卡片｜持有卡片」頁籤。網址加 #favorites／#owned 會直接打開那一頁。 */
 export async function mountFavoriteCardsTab() {
   const tabsHost = document.getElementById('mt-view-tabs');
   const favRoot = document.getElementById('fav-cards-root');
@@ -194,15 +212,19 @@ export async function mountFavoriteCardsTab() {
   let data = null;
   async function loadData() {
     if (data) return data;
-    const [cardsRaw, rarities, classes, elements] = await Promise.all([
+    const [cardsRaw, rarities, classes, elements, characters, tags] = await Promise.all([
       loadJSON(DataSources.cards),
       loadJSON(DataSources.rarities),
       loadJSON(DataSources.classes),
       loadJSON(DataSources.elements),
+      loadJSON(DataSources.characters),
+      loadJSON(DataSources.tags),
     ]);
+    const cardMaps = { rarityMap: toMap(rarities), classMap: toMap(classes), elementMap: toMap(elements) };
     data = {
       cards: sortCardsByOrder(cardsRaw),
-      cardMaps: { rarityMap: toMap(rarities), classMap: toMap(classes), elementMap: toMap(elements) },
+      cardMaps,
+      infoMaps: { ...cardMaps, characterMap: toMap(characters), tagMap: toMap(tags) },
     };
     return data;
   }
@@ -211,7 +233,7 @@ export async function mountFavoriteCardsTab() {
   // 連在一起的選單列，選到的那格換底色 (2026-11-08)
   bar.className = 'mt-view-tabs';
   bar.setAttribute('role', 'tablist');
-  const views = [['teams', '我的隊伍'], ['favorites', '常用卡片']];
+  const views = [['teams', '我的隊伍'], ['favorites', '常用卡片'], ['owned', '持有卡片']];
   const btns = {};
   for (const [key, label] of views) {
     const btn = document.createElement('button');
@@ -230,17 +252,20 @@ export async function mountFavoriteCardsTab() {
       btns[k].classList.toggle('active', k === key);
       btns[k].setAttribute('aria-selected', String(k === key));
     }
-    const fav = key === 'favorites';
+    current = key;
+    const fav = key !== 'teams';
     for (const id of TEAMS_PARTS) {
       const el = document.getElementById(id);
       if (el) el.hidden = fav;
     }
     favRoot.hidden = !fav;
-    history.replaceState(null, '', fav ? '#favorites' : location.pathname + location.search);
-    if (fav) renderFavoriteTab(favRoot, await loadData());
+    history.replaceState(null, '', fav ? `#${key}` : location.pathname + location.search);
+    if (fav) renderFavoriteTab(favRoot, await loadData(), key);
   }
+  let current = 'teams';
   window.addEventListener('nuguide:favorites-changed', async () => {
-    if (!favRoot.hidden) renderFavoriteTab(favRoot, await loadData());
+    if (!favRoot.hidden) renderFavoriteTab(favRoot, await loadData(), current);
   });
-  show(location.hash === '#favorites' ? 'favorites' : 'teams');
+  const fromHash = location.hash.slice(1);
+  show(fromHash === 'favorites' || fromHash === 'owned' ? fromHash : 'teams');
 }

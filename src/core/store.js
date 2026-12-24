@@ -104,6 +104,8 @@ export async function exportTeams(stageId = null) {
     data: payload,
     // 常用卡片 (2026-11-08)：只有整份備份才帶
     ...(stageId ? {} : { favoriteCards: readFavoriteCards() }),
+    // 持有卡片 (2026-12-25)：一樣只有整份備份才帶
+    ...(stageId ? {} : { ownedCards: readOwnedCards() }),
   };
 }
 
@@ -152,9 +154,19 @@ export async function importTeams(payload, mode = 'merge', { resolveFavoriteCard
     }
     all[stageId] = existing;
   }
+  // 持有卡片 (2026-12-25)：不管「加入」或「覆蓋」都只合併（本瀏覽器原本的在前，
+  // 檔案裡多的接在後面），沒有上限、不會刪掉。舊備份檔沒有 ownedCards＝不動。
+  let nextOwned = null;
+  if (Array.isArray(payload.ownedCards)) {
+    const local = readOwnedCards();
+    const localSet = new Set(local);
+    const fileIds = [...new Set(payload.ownedCards.filter((id) => typeof id === 'string'))];
+    nextOwned = [...local, ...fileIds.filter((id) => !localSet.has(id))];
+  }
   const ok = writeAll(all);
   if (!ok) throw new Error('匯入失敗，請確認瀏覽器儲存空間是否已滿。');
   if (nextFavorites) writeFavoriteCards(nextFavorites);
+  if (nextOwned) writeOwnedCards(nextOwned);
   return true;
 }
 
@@ -186,6 +198,38 @@ export async function getFavoriteCards() {
 }
 export async function setFavoriteCards(ids) {
   if (!writeFavoriteCards(ids)) throw new Error('儲存失敗，請確認瀏覽器儲存空間是否已滿。');
+  return true;
+}
+
+// ---- 持有卡片 (2026-12-25) ----
+// 玩家自己有哪些卡（卡片 id），「只看持有」用。跟常用卡片分開、沒有張數上限，
+// 只存在這個瀏覽器；整份備份會一起帶。
+const OWNED_KEY = 'ownedCards';
+
+function readOwnedCards() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(OWNED_KEY));
+    return Array.isArray(raw) ? raw.filter((id) => typeof id === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+function writeOwnedCards(ids) {
+  try {
+    localStorage.setItem(OWNED_KEY, JSON.stringify(ids));
+    return true;
+  } catch (err) {
+    console.error('寫入持有卡片失敗（可能是瀏覽器儲存空間已滿）。', err);
+    return false;
+  }
+}
+export async function getOwnedCards() {
+  return readOwnedCards();
+}
+export async function setOwnedCards(ids) {
+  if (!writeOwnedCards(ids)) throw new Error('儲存失敗，請確認瀏覽器儲存空間是否已滿。');
+  // 請瀏覽器不要在空間不足時自動清掉這個網站的資料（玩家自己清除還是會沒）
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch { /* 不支援就算了 */ }
   return true;
 }
 

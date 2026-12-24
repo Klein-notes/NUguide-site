@@ -6,6 +6,7 @@ import { renderCardGrid } from './CardGrid.js';
 import { renderCardButton } from './CardButton.js';
 import { showCardInfoModal } from './CardInfoModal.js';
 import { openDigestModal } from './DigestModal.js';
+import { createOwnedToggle } from './OwnedToggle.js';
 import { loadJSON, DataSources, toMap } from '../core/dataLoader.js';
 import { filterCards } from '../modules/cardFilter.js';
 import { sortCardsByOrder } from '../modules/cardSort.js';
@@ -276,6 +277,8 @@ export function openTeamPicker(initialMembers = [], opts = {}) {
   const editable = !!(opts.editableGroups && usedGroups);
   const fixedLocked = opts.lockedCards || null;
   const favoriteIds = new Set(opts.favoriteIds || []);
+  // 持有卡片 (2026-12-25)：有傳 ownedIds（前台我的隊伍）才有「只看持有卡片」
+  const ownedIds = opts.ownedIds ? new Set(opts.ownedIds) : null;
   function currentLocked() {
     if (!editable) return fixedLocked;
     const m = new Map();
@@ -354,9 +357,10 @@ export function openTeamPicker(initialMembers = [], opts = {}) {
       const shown = favoriteIds.size
         ? [...list.filter((c) => favoriteIds.has(c.id)), ...list.filter((c) => !favoriteIds.has(c.id))]
         : list;
-      openDigestModal({ cards: shown, tagIds, infoMaps });
+      openDigestModal({ cards: shown, tagIds, infoMaps, ...(ownedToggle ? { owned: { ids: ownedIds, on: ownedToggle.isOn() } } : {}) });
     }
-    const bar = createFilterBar(filterHost, { onDigest: openDigest });
+    const ownedToggle = ownedIds ? createOwnedToggle('只看持有卡片', () => renderGrid()) : null;
+    const bar = createFilterBar(filterHost, { onDigest: openDigest, ownedToggle });
     bar.el.classList.add('fbar--in-row');
 
     const { close, box } = openModal({
@@ -479,13 +483,17 @@ export function openTeamPicker(initialMembers = [], opts = {}) {
 
     let lastFiltered = cards;
     function renderGrid() {
-      renderPinnedGrid(favHost, gridHost, withoutLocked(lastFiltered, currentLocked()), favoriteIds, cardMaps, {
+      let pool = withoutLocked(lastFiltered, currentLocked());
+      const ownedOn = ownedToggle && ownedToggle.isOn();
+      if (ownedOn) pool = pool.filter((c) => ownedIds.has(c.id));
+      const noOwned = ownedOn && !ownedIds.size;
+      renderPinnedGrid(favHost, gridHost, pool, favoriteIds, cardMaps, {
         onCardClick: pickCard,
         onInfoClick: (card) => showCardInfoModal(card, infoMaps),
         isDisabled: (card) => members.includes(card.id),
         compact: true,
-        emptyTitle: '沒有符合條件的卡片',
-        emptyBody: '試著取消一些篩選條件，範圍會重新放寬。',
+        emptyTitle: noOwned ? '還沒有持有卡片' : '沒有符合條件的卡片',
+        emptyBody: noOwned ? '到「我的隊伍 → 持有卡片」選取。' : '試著取消一些篩選條件，範圍會重新放寬。',
       });
     }
 
@@ -493,7 +501,7 @@ export function openTeamPicker(initialMembers = [], opts = {}) {
       lastFiltered = filterCards(cards, state, panel.schema, panel.cdRanges);
       renderGrid();
       bar.update(panel);
-    }, { onDigest: openDigest });
+    }, { onDigest: openDigest, ownedToggle, onReset: () => { if (ownedToggle) ownedToggle.set(false); } });
 
     renderSlots();
     renderGrid();

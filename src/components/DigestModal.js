@@ -12,6 +12,7 @@
 import { loadJSON, resolveAsset } from '../core/dataLoader.js';
 import { openModal } from './Modal.js';
 import { showCardInfoModal } from './CardInfoModal.js';
+import { createOwnedToggle } from './OwnedToggle.js';
 import { highlightTagLabel } from './TagPicker.js';
 import { sanitizeNoteHtml } from '../core/sanitizeNote.js';
 
@@ -97,8 +98,10 @@ function renderFace(card, rarity, face, onClick) {
  * @param {Array} opts.cards - 目前篩選剩下的卡（照卡片列表的順序）
  * @param {string[]} opts.tagIds - 選了的技能 Tag，照點選先後
  * @param {Object} opts.infoMaps - 跟 showCardInfoModal 一樣的 maps（要有 rarityMap、tagMap）
+ * @param {{ ids: Set<string>, on: boolean }} [opts.owned] - 「只看持有」(2026-12-25)：有傳才在視窗
+ *   上方加開關（電腦在標題列右邊、手機在標題下一行），預設照 on；在視窗裡切換不影響外面
  */
-export async function openDigestModal({ cards, tagIds, infoMaps }) {
+export async function openDigestModal({ cards, tagIds, infoMaps, owned }) {
   const digest = await loadJSON(DIGEST_PATH).catch(() => ({}));
   const { rarityMap, tagMap } = infoMaps;
 
@@ -114,6 +117,7 @@ export async function openDigestModal({ cards, tagIds, infoMaps }) {
     const rarity = rarityMap ? rarityMap.get(card.rarityId) : null;
     const row = document.createElement('div');
     row.className = 'dg-row';
+    row.dataset.cardId = card.id;
 
     const face = renderFace(card, rarity, entry.face, () => showCardInfoModal(card, infoMaps));
     faces.push(face);
@@ -146,6 +150,12 @@ export async function openDigestModal({ cards, tagIds, infoMaps }) {
     list.appendChild(row);
   }
 
+  // 「只看持有」：沒有任何一張可以顯示時，列表放一句說明
+  const ownedEmpty = document.createElement('div');
+  ownedEmpty.className = 'dg-empty';
+  ownedEmpty.hidden = true;
+  list.appendChild(ownedEmpty);
+
   const { box, overlay } = openModal({ title: '數值對照', body });
   box.classList.add('modal-digest');
   overlay.classList.add('modal-overlay-digest');
@@ -156,11 +166,38 @@ export async function openDigestModal({ cards, tagIds, infoMaps }) {
   hint.textContent = '★ 點頭像可顯示「卡片資訊」';
   header.appendChild(hint);
 
+  let paintFade = () => {};
+  if (owned) {
+    const ids = owned.ids || new Set();
+    const toggle = createOwnedToggle('只看持有', applyOwned);
+    const inHead = toggle.make();
+    inHead.classList.add('dg-owned');
+    const closeBtn = header.querySelector('.modal-close');
+    header.insertBefore(inHead, closeBtn);
+    const ownedRow = document.createElement('div');
+    ownedRow.className = 'dg-owned-row';
+    ownedRow.appendChild(toggle.make());
+    header.after(ownedRow);
+    toggle.set(!!owned.on);
+    function applyOwned(on) {
+      let shown = 0;
+      for (const row of list.querySelectorAll('.dg-row')) {
+        row.hidden = on && !ids.has(row.dataset.cardId);
+        if (!row.hidden) shown++;
+      }
+      ownedEmpty.hidden = shown > 0;
+      ownedEmpty.textContent = ids.size ? '篩選結果裡沒有持有的卡片。' : '還沒有持有卡片，到「我的隊伍 → 持有卡片」選取。';
+      body.scrollTop = 0;
+      requestAnimationFrame(() => { faces.forEach((f) => f._place()); paintFade(); });
+    }
+    applyOwned(!!owned.on);
+  }
+
   // 底部漸層淡出：需要捲動、而且還沒捲到底時才出現
   const fade = document.createElement('div');
   fade.className = 'dg-fade';
   body.parentNode.appendChild(fade);
-  const paintFade = () => {
+  paintFade = () => {
     const more = body.scrollHeight - body.clientHeight - body.scrollTop > 1;
     fade.hidden = !more;
   };

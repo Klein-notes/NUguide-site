@@ -20,6 +20,8 @@ const TOUCH_QUERY = '(pointer: coarse)';
  *   條件摘要改放在按鈕左邊同一行
  * @param {() => void} [opts.onDigest] - 有傳才在「清空」左邊加「數值對照」按鈕
  *   (2026-12-08)；沒選任何技能 Tag 時不能按
+ * @param {Object} [opts.ownedToggle] - 「只看持有」開關 (2026-12-25)：OwnedToggle.js 的控制器，
+ *   有傳才在這條列下面多一行開關
  * @returns {{ el: HTMLElement, update: (panel:Object) => void, setNote: (html:string) => void }}
  */
 export function createFilterBar(sidebar, opts = {}) {
@@ -60,6 +62,12 @@ export function createFilterBar(sidebar, opts = {}) {
 
   const drop = document.createElement('div');
   drop.className = 'fbar-drop';
+  let ownedRow = null;
+  if (opts.ownedToggle) {
+    ownedRow = document.createElement('div');
+    ownedRow.className = 'fbar-owned';
+    ownedRow.appendChild(opts.ownedToggle.make());
+  }
 
   // 沒有說明文字（選卡視窗）時，條件摘要直接放在按鈕左邊同一行
   if (opts.noteHtml === undefined) {
@@ -69,6 +77,7 @@ export function createFilterBar(sidebar, opts = {}) {
   } else {
     bar.append(row, summary, drop);
   }
+  if (ownedRow) bar.insertBefore(ownedRow, drop);
 
   const home = { parent: null, next: null };
   let panelRef = null;

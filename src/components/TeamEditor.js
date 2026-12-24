@@ -3,7 +3,7 @@ import { openModal, confirmDialog } from './Modal.js';
 import { openCardPicker, openTeamPicker } from './CardPicker.js';
 import { renderCardButton } from './CardButton.js';
 import { loadJSON, DataSources } from '../core/dataLoader.js';
-import { saveTeam, getTeams, getAllTeamsGrouped, getFavoriteCards, TEAM_MEMBER_SLOTS } from '../core/store.js';
+import { saveTeam, getTeams, getAllTeamsGrouped, getFavoriteCards, getOwnedCards, TEAM_MEMBER_SLOTS } from '../core/store.js';
 import { computeChapterLock } from '../modules/chapterLock.js';
 import { showToast } from '../core/toast.js';
 import { sanitizeNoteHtml } from '../core/sanitizeNote.js';
@@ -22,7 +22,7 @@ const NOTE_COLOR_SWATCHES = ['#c9a45c', '#4fc8b0', '#e2604f'];
  */
 export function openTeamEditor(stageId, existingTeam = null) {
   return new Promise(async (resolve) => {
-    const [cards, rarities, elements, classes, stages, grouped, favoriteIds] = await Promise.all([
+    const [cards, rarities, elements, classes, stages, grouped, favoriteIds, ownedIds] = await Promise.all([
       loadJSON(DataSources.cards),
       loadJSON(DataSources.rarities),
       loadJSON(DataSources.elements),
@@ -30,6 +30,7 @@ export function openTeamEditor(stageId, existingTeam = null) {
       loadJSON(DataSources.stages),
       getAllTeamsGrouped(),
       getFavoriteCards(), // 常用卡片：選卡視窗排最上面
+      getOwnedCards(), // 持有卡片 (2026-12-25)：編輯整隊的「只看持有卡片」
     ]);
     // 同章鎖卡 (2026-09-27, 見 chapterLock.js)：同一章其他關卡第 1 組用過
     // 的卡。選卡時不放進卡池、另外縮小顯示；這一隊裡如果已經有這種卡
@@ -161,7 +162,7 @@ export function openTeamEditor(stageId, existingTeam = null) {
     bulkPickBtn.style.marginBottom = '8px';
     bulkPickBtn.textContent = '編輯整隊';
     bulkPickBtn.addEventListener('click', async () => {
-      const result = await openTeamPicker(members, { usedGroups: draftGroups, editableGroups: true, favoriteIds });
+      const result = await openTeamPicker(members, { usedGroups: draftGroups, editableGroups: true, favoriteIds, ownedIds });
       members = result;
       renderSlots();
     });
